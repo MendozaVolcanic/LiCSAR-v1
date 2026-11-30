@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T01:26:05.560236+00:00",
+  "actualizado": "2026-11-30T20:28:04.664950+00:00",
   "fuente": "COMET LiCSAR (Sentinel-1 InSAR)",
   "url_base": "https://gws-access.jasmin.ac.uk/public/nceo_geohazards/LiCSAR_products",
   "nota": "Solo thumbnails PNG, no GeoTIFF completos",
@@ -26,7 +26,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Taapaca"
       },
-      "actualizado": "2026-11-30T01:07:57.342456+00:00",
+      "actualizado": "2026-11-30T20:04:54.906409+00:00",
       "comet": {
         "key": "taapaca",
         "frame": "054D_10879_131313",
@@ -658,7 +658,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Parinacota"
       },
-      "actualizado": "2026-11-30T01:08:11.959115+00:00",
+      "actualizado": "2026-11-30T20:05:14.174466+00:00",
       "comet": {
         "key": "parinacota",
         "frame": "054D_10879_131313",
@@ -1290,7 +1290,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Guallatiri"
       },
-      "actualizado": "2026-11-30T01:08:27.311076+00:00",
+      "actualizado": "2026-11-30T20:05:32.511787+00:00",
       "comet": {
         "key": "guallatiri",
         "frame": "054D_10879_131313",
@@ -1922,7 +1922,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Isluga"
       },
-      "actualizado": "2026-11-30T01:08:39.193472+00:00",
+      "actualizado": "2026-11-30T20:05:51.919515+00:00",
       "comet": {
         "key": "isluga",
         "frame": "054D_10879_131313",
@@ -2554,7 +2554,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Irruputuncu"
       },
-      "actualizado": "2026-11-30T01:08:51.209223+00:00",
+      "actualizado": "2026-11-30T20:06:08.160360+00:00",
       "comet": {
         "key": "irruputuncu",
         "frame": "149A_11032_131313",
@@ -3189,7 +3189,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Ollague"
       },
-      "actualizado": "2026-11-30T01:09:07.692383+00:00",
+      "actualizado": "2026-11-30T20:06:28.840041+00:00",
       "comet": {
         "key": "ollague",
         "frame": "149A_11230_131313",
@@ -3815,7 +3815,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/San_Pedro"
       },
-      "actualizado": "2026-11-30T01:09:21.666505+00:00",
+      "actualizado": "2026-11-30T20:06:48.993688+00:00",
       "comet": {
         "key": "san_pedro_san_pablo",
         "frame": "149A_11230_131313",
@@ -4441,7 +4441,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Lascar"
       },
-      "actualizado": "2026-11-30T01:09:40.835771+00:00",
+      "actualizado": "2026-11-30T20:07:14.568508+00:00",
       "comet": {
         "key": "lascar",
         "frame": "149A_11428_131313",
@@ -5064,7 +5064,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Tupungatito"
       },
-      "actualizado": "2026-11-30T01:09:54.672302+00:00",
+      "actualizado": "2026-11-30T20:07:39.982640+00:00",
       "comet": {
         "key": "tupungatito",
         "frame": "120A_12286_131313",
@@ -5708,7 +5708,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/San_Jose"
       },
-      "actualizado": "2026-11-30T01:10:10.502186+00:00",
+      "actualizado": "2026-11-30T20:08:02.701755+00:00",
       "comet": {
         "key": "san_jose",
         "frame": "083D_12440_131313",
@@ -6340,7 +6340,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Tinguiririca"
       },
-      "actualizado": "2026-11-30T01:10:23.363331+00:00",
+      "actualizado": "2026-11-30T20:08:23.899839+00:00",
       "comet": {
         "key": "tinguiririca",
         "frame": "018A_12472_131313",
@@ -6954,7 +6954,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Planchon_Peteroa"
       },
-      "actualizado": "2026-11-30T01:10:39.526863+00:00",
+      "actualizado": "2026-11-30T20:08:42.386494+00:00",
       "comet": {
         "key": "planchon-peteroa",
         "frame": "018A_12472_131313",
@@ -7571,7 +7571,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Descabezado_Grande"
       },
-      "actualizado": "2026-11-30T01:10:53.513557+00:00",
+      "actualizado": "2026-11-30T20:08:58.870093+00:00",
       "comet": {
         "key": "descabezado_grande",
         "frame": "083D_12636_131313",
@@ -8194,7 +8194,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Tatara_San_Pedro"
       },
-      "actualizado": "2026-11-30T01:11:05.251876+00:00"
+      "actualizado": "2026-11-30T20:09:19.884113+00:00"
     },
     "Laguna del Maule": {
       "nombre": "Laguna del Maule",
@@ -8218,7 +8218,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Laguna_del_Maule"
       },
-      "actualizado": "2026-11-30T01:11:18.963167+00:00",
+      "actualizado": "2026-11-30T20:09:42.076823+00:00",
       "comet": {
         "key": "laguna_del_maule",
         "frame": "018A_12668_131313",
@@ -8862,7 +8862,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Nevado_de_Longavi"
       },
-      "actualizado": "2026-11-30T01:11:34.581045+00:00",
+      "actualizado": "2026-11-30T20:10:00.112552+00:00",
       "comet": {
         "key": "nevado_de_longavi",
         "frame": "018A_12668_131313",
@@ -9488,7 +9488,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Nevados_de_Chillan"
       },
-      "actualizado": "2026-11-30T01:11:47.801077+00:00",
+      "actualizado": "2026-11-30T20:10:18.683472+00:00",
       "comet": {
         "key": "nevados_de_chillan",
         "frame": "083D_12636_131313",
@@ -10108,7 +10108,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Antuco"
       },
-      "actualizado": "2026-11-30T01:12:01.387229+00:00",
+      "actualizado": "2026-11-30T20:10:37.327514+00:00",
       "comet": {
         "key": "antuco",
         "frame": "091A_12777_131313",
@@ -10761,7 +10761,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Copahue"
       },
-      "actualizado": "2026-11-30T01:12:14.648191+00:00",
+      "actualizado": "2026-11-30T20:10:53.101098+00:00",
       "comet": {
         "key": "copahue",
         "frame": "083D_12832_131313",
@@ -11384,7 +11384,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Callaqui"
       },
-      "actualizado": "2026-11-30T01:12:29.629931+00:00",
+      "actualizado": "2026-11-30T20:11:12.772444+00:00",
       "comet": {
         "key": "callaqui",
         "frame": "083D_12832_131313",
@@ -12007,7 +12007,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Lonquimay"
       },
-      "actualizado": "2026-11-30T01:12:44.528298+00:00",
+      "actualizado": "2026-11-30T20:11:30.680440+00:00",
       "comet": {
         "key": "lonquimay",
         "frame": "083D_12832_131313",
@@ -12630,7 +12630,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Llaima"
       },
-      "actualizado": "2026-11-30T01:12:56.524011+00:00",
+      "actualizado": "2026-11-30T20:11:48.821350+00:00",
       "comet": {
         "key": "llaima",
         "frame": "083D_12832_131313",
@@ -13253,7 +13253,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Sollipulli"
       },
-      "actualizado": "2026-11-30T01:13:07.667599+00:00",
+      "actualizado": "2026-11-30T20:12:03.368105+00:00",
       "comet": {
         "key": "sollipulli",
         "frame": "083D_12832_131313",
@@ -13876,7 +13876,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Villarrica"
       },
-      "actualizado": "2026-11-30T01:13:22.429141+00:00",
+      "actualizado": "2026-11-30T20:12:21.627706+00:00",
       "comet": {
         "key": "villarrica",
         "frame": "164A_12971_071312",
@@ -14481,7 +14481,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Quetrupillan"
       },
-      "actualizado": "2026-11-30T01:13:35.264921+00:00",
+      "actualizado": "2026-11-30T20:12:41.040672+00:00",
       "comet": {
         "key": "quetrupillan",
         "frame": "164A_12971_071312",
@@ -15086,7 +15086,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Lanin"
       },
-      "actualizado": "2026-11-30T01:13:49.748183+00:00",
+      "actualizado": "2026-11-30T20:12:59.801264+00:00",
       "comet": {
         "key": "lanin",
         "frame": "083D_13027_131313",
@@ -15703,7 +15703,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Mocho_Choshuenco"
       },
-      "actualizado": "2026-11-30T01:14:00.683012+00:00",
+      "actualizado": "2026-11-30T20:13:15.591870+00:00",
       "comet": {
         "key": "mocho-choshuenco",
         "frame": "083D_13027_131313",
@@ -16320,7 +16320,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Carran___Los_Venados"
       },
-      "actualizado": "2026-11-30T01:14:13.850858+00:00",
+      "actualizado": "2026-11-30T20:13:29.524538+00:00",
       "comet": {
         "key": "carran_los_venados",
         "frame": "083D_13027_131313",
@@ -16937,7 +16937,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Puyehue___Cordon_Caulle"
       },
-      "actualizado": "2026-11-30T01:14:24.583195+00:00",
+      "actualizado": "2026-11-30T20:13:43.776685+00:00",
       "comet": {
         "key": "puyehue_cordon_caulle",
         "frame": "083D_13027_131313",
@@ -17542,7 +17542,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Antillanca___Casablanca"
       },
-      "actualizado": "2026-11-30T01:14:35.296757+00:00",
+      "actualizado": "2026-11-30T20:14:01.779141+00:00",
       "comet": {
         "key": "antillanca_group",
         "frame": "083D_13027_131313",
@@ -18159,7 +18159,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Osorno"
       },
-      "actualizado": "2026-11-30T01:14:47.433287+00:00",
+      "actualizado": "2026-11-30T20:14:17.151224+00:00",
       "comet": {
         "key": "osorno",
         "frame": "164A_13146_131313",
@@ -18770,7 +18770,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Calbuco"
       },
-      "actualizado": "2026-11-30T01:14:58.898577+00:00",
+      "actualizado": "2026-11-30T20:14:32.176105+00:00",
       "comet": {
         "key": "calbuco",
         "frame": "164A_13146_131313",
@@ -19381,7 +19381,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Hornopiren"
       },
-      "actualizado": "2026-11-30T01:15:09.422021+00:00",
+      "actualizado": "2026-11-30T20:14:46.108274+00:00",
       "comet": {
         "key": "hornopiren",
         "frame": "083D_13222_131313",
@@ -20037,7 +20037,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Huequi"
       },
-      "actualizado": "2026-11-30T01:15:21.109878+00:00",
+      "actualizado": "2026-11-30T20:15:02.951276+00:00",
       "comet": {
         "key": "huequi",
         "frame": "083D_13222_131313",
@@ -20693,7 +20693,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Michinmahuida"
       },
-      "actualizado": "2026-11-30T01:15:31.449913+00:00",
+      "actualizado": "2026-11-30T20:15:17.710353+00:00",
       "comet": {
         "key": "michinmahuida",
         "frame": "083D_13222_131313",
@@ -21349,7 +21349,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Chaiten"
       },
-      "actualizado": "2026-11-30T01:15:44.211063+00:00",
+      "actualizado": "2026-11-30T20:15:34.854844+00:00",
       "comet": {
         "key": "chaiten",
         "frame": "083D_13222_131313",
@@ -22005,7 +22005,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Corcovado"
       },
-      "actualizado": "2026-11-30T01:15:56.047263+00:00",
+      "actualizado": "2026-11-30T20:15:51.406897+00:00",
       "comet": {
         "key": "corcovado",
         "frame": "083D_13222_131313",
@@ -22661,7 +22661,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Yate"
       },
-      "actualizado": "2026-11-30T01:16:07.941334+00:00",
+      "actualizado": "2026-11-30T20:16:05.169758+00:00",
       "comet": {
         "key": "yate",
         "frame": "083D_13222_131313",
@@ -23317,7 +23317,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Melimoyu"
       },
-      "actualizado": "2026-11-30T01:16:18.136915+00:00",
+      "actualizado": "2026-11-30T20:16:18.700329+00:00",
       "comet": {
         "key": "melimoyu",
         "frame": "083D_13416_131313",
@@ -23964,7 +23964,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Mentolat"
       },
-      "actualizado": "2026-11-30T01:16:31.661213+00:00",
+      "actualizado": "2026-11-30T20:16:34.557207+00:00",
       "comet": {
         "key": "mentolat",
         "frame": "083D_13416_131313",
@@ -24611,7 +24611,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Maca"
       },
-      "actualizado": "2026-11-30T01:16:42.841977+00:00",
+      "actualizado": "2026-11-30T20:16:47.056075+00:00",
       "comet": {
         "key": "maca",
         "frame": "083D_13416_131313",
@@ -25258,7 +25258,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Cay"
       },
-      "actualizado": "2026-11-30T01:16:53.914410+00:00",
+      "actualizado": "2026-11-30T20:17:02.766621+00:00",
       "comet": {
         "key": "cay",
         "frame": "083D_13416_131313",
@@ -25893,8 +25893,8 @@
       "ascendente": {
         "track": 62,
         "frame_id": "062A_13661_121313",
-        "par_fechas": "20261013_20261025",
-        "total_interferogramas": 2620,
+        "par_fechas": "20261106_20261118",
+        "total_interferogramas": 2628,
         "unw_disponible": true,
         "coh_disponible": true,
         "ruta_local": "licsar/Hudson"
@@ -25908,7 +25908,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Hudson"
       },
-      "actualizado": "2026-11-30T01:17:06.170417+00:00",
+      "actualizado": "2026-11-30T20:17:17.952368+00:00",
       "comet": {
         "key": "cerro_hudson",
         "frame": "010D_13610_131313",
