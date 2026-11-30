@@ -1,14 +1,14 @@
 {
   "volcan": "Taapaca",
   "frame": "054D_10879_131313",
-  "actualizado": "2026-11-23T18:58:50.939661+00:00",
+  "actualizado": "2026-11-30T01:19:41.185604+00:00",
   "fuente": "COMET LiCSBAS x100 filt (serie/velocidad calculadas por LiCSAR-v1)",
   "n_fechas": 410,
   "rango_fechas": [
     "2014-10-21",
     "2026-05-09"
   ],
-  "dias_latencia": 198,
+  "dias_latencia": 205,
   "roi": {
     "row_min": 38,
     "row_max": 59,
@@ -1274,7 +1274,7 @@
   "geometrias": {
     "ascendente": {
       "frame": "149A_10834_131313",
-      "velocity_los_cm_yr": -0.013,
+      "velocity_los_cm_yr": -0.009,
       "px": 441,
       "e": -0.595,
       "u": 0.791
@@ -1288,7 +1288,7 @@
     }
   },
   "descomposicion": {
-    "vertical_cm_yr": -0.016,
-    "este_cm_yr": 0.001
+    "vertical_cm_yr": -0.013,
+    "este_cm_yr": -0.002
   }
 }

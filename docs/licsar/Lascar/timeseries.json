@@ -1,14 +1,14 @@
 {
   "volcan": "Lascar",
   "frame": "149A_11428_131313",
-  "actualizado": "2026-11-23T19:00:47.934194+00:00",
+  "actualizado": "2026-11-30T01:21:28.448413+00:00",
   "fuente": "COMET LiCSBAS x100 filt (serie/velocidad calculadas por LiCSAR-v1)",
   "n_fechas": 461,
   "rango_fechas": [
     "2014-10-27",
     "2026-11-18"
   ],
-  "dias_latencia": 5,
+  "dias_latencia": 12,
   "roi": {
     "row_min": 40,
     "row_max": 61,
@@ -1434,7 +1434,7 @@
     },
     "descendente": {
       "frame": "156D_11226_131313",
-      "velocity_los_cm_yr": -0.033,
+      "velocity_los_cm_yr": -0.034,
       "px": 441,
       "e": 0.537,
       "u": 0.833
