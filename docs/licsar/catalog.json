@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T20:28:04.664950+00:00",
+  "actualizado": "2026-12-02T04:02:59.963354+00:00",
   "fuente": "COMET LiCSAR (Sentinel-1 InSAR)",
   "url_base": "https://gws-access.jasmin.ac.uk/public/nceo_geohazards/LiCSAR_products",
   "nota": "Solo thumbnails PNG, no GeoTIFF completos",
@@ -4981,21 +4981,6 @@
         },
         "probmaps": [
           {
-            "par": "20261013_20261106",
-            "fecha": "2026-10-13 - 2026-11-06",
-            "imagen": "probmap/20261013_20261106.jpg"
-          },
-          {
-            "par": "20261025_20261031",
-            "fecha": "2026-10-25 - 2026-10-31",
-            "imagen": "probmap/20261025_20261031.jpg"
-          },
-          {
-            "par": "20261025_20261106",
-            "fecha": "2026-10-25 - 2026-11-06",
-            "imagen": "probmap/20261025_20261106.jpg"
-          },
-          {
             "par": "20261025_20261112",
             "fecha": "2026-10-25 - 2026-11-12",
             "imagen": "probmap/20261025_20261112.jpg"
@@ -5026,9 +5011,24 @@
             "imagen": "probmap/20261106_20261118.jpg"
           },
           {
+            "par": "20261106_20261124",
+            "fecha": "2026-11-06 - 2026-11-24",
+            "imagen": "probmap/20261106_20261124.jpg"
+          },
+          {
             "par": "20261112_20261118",
             "fecha": "2026-11-12 - 2026-11-18",
             "imagen": "probmap/20261112_20261118.jpg"
+          },
+          {
+            "par": "20261112_20261124",
+            "fecha": "2026-11-12 - 2026-11-24",
+            "imagen": "probmap/20261112_20261124.jpg"
+          },
+          {
+            "par": "20261118_20261124",
+            "fecha": "2026-11-18 - 2026-11-24",
+            "imagen": "probmap/20261118_20261124.jpg"
           }
         ],
         "timeseries": true,
