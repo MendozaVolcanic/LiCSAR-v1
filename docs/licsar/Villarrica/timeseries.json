@@ -1,7 +1,7 @@
 {
   "volcan": "Villarrica",
   "frame": "164A_12971_071312",
-  "actualizado": "2026-12-07T01:15:34.316781+00:00",
+  "actualizado": "2026-12-07T20:54:32.779330+00:00",
   "fuente": "COMET LiCSBAS x100 filt (serie/velocidad calculadas por LiCSAR-v1)",
   "n_fechas": 319,
   "rango_fechas": [
@@ -1008,14 +1008,14 @@
     },
     "descendente": {
       "frame": "083D_13027_131313",
-      "velocity_los_cm_yr": 0.024,
-      "px": 409,
+      "velocity_los_cm_yr": 0.012,
+      "px": 405,
       "e": 0.602,
       "u": 0.777
     }
   },
   "descomposicion": {
-    "vertical_cm_yr": 0.024,
-    "este_cm_yr": 0.009
+    "vertical_cm_yr": 0.016,
+    "este_cm_yr": -0.001
   }
 }

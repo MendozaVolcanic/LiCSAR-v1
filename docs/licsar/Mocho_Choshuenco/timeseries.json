@@ -1,7 +1,7 @@
 {
   "volcan": "Mocho-Choshuenco",
   "frame": "164A_12971_071312",
-  "actualizado": "2026-12-07T01:16:00.621914+00:00",
+  "actualizado": "2026-12-07T20:54:57.382989+00:00",
   "fuente": "COMET LiCSBAS x100 filt (serie/velocidad calculadas por LiCSAR-v1)",
   "n_fechas": 305,
   "rango_fechas": [
@@ -966,14 +966,14 @@
     },
     "descendente": {
       "frame": "083D_13027_131313",
-      "velocity_los_cm_yr": 0.002,
-      "px": 82,
+      "velocity_los_cm_yr": -0.005,
+      "px": 80,
       "e": 0.593,
       "u": 0.784
     }
   },
   "descomposicion": {
-    "vertical_cm_yr": 0.05,
-    "este_cm_yr": -0.063
+    "vertical_cm_yr": 0.045,
+    "este_cm_yr": -0.068
   }
 }
