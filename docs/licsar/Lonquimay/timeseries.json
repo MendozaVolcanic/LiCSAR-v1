@@ -1,14 +1,14 @@
 {
   "volcan": "Lonquimay",
   "frame": "083D_12832_131313",
-  "actualizado": "2026-11-30T20:24:17.235591+00:00",
+  "actualizado": "2026-12-07T01:15:05.445978+00:00",
   "fuente": "COMET LiCSBAS x100 filt (serie/velocidad calculadas por LiCSAR-v1)",
   "n_fechas": 413,
   "rango_fechas": [
     "2014-10-23",
     "2026-08-16"
   ],
-  "dias_latencia": 106,
+  "dias_latencia": 113,
   "roi": {
     "row_min": 34,
     "row_max": 65,
@@ -869,7 +869,7 @@
   "geometrias": {
     "ascendente": {
       "frame": "091A_12777_131313",
-      "velocity_los_cm_yr": 0.044,
+      "velocity_los_cm_yr": 0.046,
       "px": 231,
       "e": -0.574,
       "u": 0.801
@@ -883,7 +883,7 @@
     }
   },
   "descomposicion": {
-    "vertical_cm_yr": 0.024,
-    "este_cm_yr": -0.043
+    "vertical_cm_yr": 0.025,
+    "este_cm_yr": -0.045
   }
 }

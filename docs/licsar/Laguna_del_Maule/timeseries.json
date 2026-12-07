@@ -1,14 +1,14 @@
 {
   "volcan": "Laguna del Maule",
   "frame": "018A_12668_131313",
-  "actualizado": "2026-11-30T20:23:12.371969+00:00",
+  "actualizado": "2026-12-07T01:14:11.116879+00:00",
   "fuente": "COMET LiCSBAS x100 filt (serie/velocidad calculadas por LiCSAR-v1)",
   "n_fechas": 360,
   "rango_fechas": [
     "2014-10-06",
     "2026-10-04"
   ],
-  "dias_latencia": 57,
+  "dias_latencia": 64,
   "roi": {
     "row_min": 37,
     "row_max": 58,
@@ -770,14 +770,14 @@
     },
     "descendente": {
       "frame": "083D_12636_131313",
-      "velocity_los_cm_yr": 0.885,
+      "velocity_los_cm_yr": 0.886,
       "px": 187,
       "e": 0.596,
       "u": 0.784
     }
   },
   "descomposicion": {
-    "vertical_cm_yr": 1.084,
-    "este_cm_yr": 0.058
+    "vertical_cm_yr": 1.085,
+    "este_cm_yr": 0.059
   }
 }
