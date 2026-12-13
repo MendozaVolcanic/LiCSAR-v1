@@ -614,6 +614,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-02-02",
+        "frame_asc": "2026-10-25",
+        "frame_desc": "2026-05-09",
+        "serie": "2026-10-25",
+        "ultimo_dato": "2026-10-25"
       }
     },
     "Parinacota": {
@@ -1238,6 +1245,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-02-20",
+        "frame_asc": "2026-10-25",
+        "frame_desc": "2026-05-09",
+        "serie": "2026-05-09",
+        "ultimo_dato": "2026-10-25"
       }
     },
     "Guallatiri": {
@@ -1850,6 +1864,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-02-02",
+        "frame_asc": "2026-10-25",
+        "frame_desc": "2026-05-09",
+        "serie": "2026-10-25",
+        "ultimo_dato": "2026-10-25"
       }
     },
     "Isluga": {
@@ -2474,6 +2495,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-02-20",
+        "frame_asc": "2026-10-25",
+        "frame_desc": "2026-05-09",
+        "serie": "2026-05-09",
+        "ultimo_dato": "2026-10-25"
       }
     },
     "Irruputuncu": {
@@ -3071,6 +3099,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-10-13",
+        "frame_asc": "2026-10-13",
+        "frame_desc": "2026-10-20",
+        "serie": "2026-10-13",
+        "ultimo_dato": "2026-10-20"
       }
     },
     "Ollague": {
@@ -3695,6 +3730,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-04-27",
+        "frame_asc": "2026-10-13",
+        "frame_desc": "2026-10-20",
+        "serie": "2026-10-13",
+        "ultimo_dato": "2026-10-20"
       }
     },
     "San Pedro": {
@@ -4319,6 +4361,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-04-27",
+        "frame_asc": "2026-12-06",
+        "frame_desc": "2026-11-19",
+        "serie": "2026-10-13",
+        "ultimo_dato": "2026-12-06"
       }
     },
     "Lascar": {
@@ -4934,6 +4983,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-10-25",
+        "frame_asc": "2026-12-06",
+        "frame_desc": "2026-11-19",
+        "serie": "2026-11-24",
+        "ultimo_dato": "2026-12-06"
       }
     },
     "Tupungatito": {
@@ -5570,6 +5626,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-05-07",
+        "frame_asc": "2024-08-26",
+        "frame_desc": "2026-03-30",
+        "serie": "2023-06-16",
+        "ultimo_dato": "2026-05-07"
       }
     },
     "San Jose": {
@@ -6194,6 +6257,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-05-17",
+        "frame_asc": "2024-08-26",
+        "frame_desc": "2026-07-23",
+        "serie": "2026-07-23",
+        "ultimo_dato": "2026-07-23"
       }
     },
     "Tinguiririca": {
@@ -6818,6 +6888,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-05-17",
+        "frame_asc": "2026-10-16",
+        "frame_desc": "2026-07-23",
+        "serie": "2026-10-16",
+        "ultimo_dato": "2026-10-16"
       }
     },
     "Planchon-Peteroa": {
@@ -7427,6 +7504,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-09-04",
+        "frame_asc": "2026-10-16",
+        "frame_desc": "2026-07-23",
+        "serie": "2026-10-16",
+        "ultimo_dato": "2026-10-16"
       }
     },
     "Descabezado Grande": {
@@ -8036,6 +8120,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-09-04",
+        "frame_asc": "2026-10-16",
+        "frame_desc": "2026-08-28",
+        "serie": "2026-08-28",
+        "ultimo_dato": "2026-10-16"
       }
     },
     "Tatara-San Pedro": {
@@ -8060,7 +8151,14 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Tatara_San_Pedro"
       },
-      "actualizado": "2026-12-10T23:53:11.755915+00:00"
+      "actualizado": "2026-12-10T23:53:11.755915+00:00",
+      "frescura": {
+        "comet_ifg": null,
+        "frame_asc": "2026-12-03",
+        "frame_desc": "2026-08-28",
+        "serie": null,
+        "ultimo_dato": "2026-12-03"
+      }
     },
     "Laguna del Maule": {
       "nombre": "Laguna del Maule",
@@ -8657,6 +8755,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-05-17",
+        "frame_asc": "2026-12-03",
+        "frame_desc": "2026-08-28",
+        "serie": "2026-10-04",
+        "ultimo_dato": "2026-12-03"
       }
     },
     "Nevado de Longavi": {
@@ -9281,6 +9386,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-07-30",
+        "frame_asc": "2026-12-03",
+        "frame_desc": "2026-08-28",
+        "serie": "2026-10-04",
+        "ultimo_dato": "2026-12-03"
       }
     },
     "Nevados de Chillan": {
@@ -9878,6 +9990,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-05-17",
+        "frame_asc": "2026-10-09",
+        "frame_desc": "2026-08-28",
+        "serie": "2026-08-28",
+        "ultimo_dato": "2026-10-09"
       }
     },
     "Antuco": {
@@ -10529,6 +10648,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-11-26",
+        "frame_asc": "2026-11-26",
+        "frame_desc": "2026-08-28",
+        "serie": "2026-10-09",
+        "ultimo_dato": "2026-11-26"
       }
     },
     "Copahue": {
@@ -11180,6 +11306,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-11-26",
+        "frame_asc": "2026-11-26",
+        "frame_desc": "2026-08-16",
+        "serie": "2026-08-16",
+        "ultimo_dato": "2026-11-26"
       }
     },
     "Callaqui": {
@@ -11831,6 +11964,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-11-26",
+        "frame_asc": "2026-11-26",
+        "frame_desc": "2026-08-16",
+        "serie": "2026-08-16",
+        "ultimo_dato": "2026-11-26"
       }
     },
     "Lonquimay": {
@@ -12482,6 +12622,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-11-26",
+        "frame_asc": "2026-11-26",
+        "frame_desc": "2026-08-16",
+        "serie": "2026-08-16",
+        "ultimo_dato": "2026-11-26"
       }
     },
     "Llaima": {
@@ -13097,6 +13244,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-06-10",
+        "frame_asc": "2026-11-26",
+        "frame_desc": "2026-08-16",
+        "serie": "2026-08-16",
+        "ultimo_dato": "2026-11-26"
       }
     },
     "Sollipulli": {
@@ -13712,6 +13866,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-06-10",
+        "frame_asc": "2026-11-26",
+        "frame_desc": "2026-08-16",
+        "serie": "2026-08-16",
+        "ultimo_dato": "2026-11-26"
       }
     },
     "Villarrica": {
@@ -14309,6 +14470,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-02-27",
+        "frame_asc": "2026-02-27",
+        "frame_desc": "2026-08-16",
+        "serie": "2026-02-27",
+        "ultimo_dato": "2026-08-16"
       }
     },
     "Quetrupillan": {
@@ -14906,6 +15074,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-02-27",
+        "frame_asc": "2026-02-27",
+        "frame_desc": "2026-12-02",
+        "serie": "2026-02-27",
+        "ultimo_dato": "2026-12-02"
       }
     },
     "Lanin": {
@@ -15527,6 +15702,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-08-16",
+        "frame_asc": "2026-02-27",
+        "frame_desc": "2026-12-02",
+        "serie": "2026-12-02",
+        "ultimo_dato": "2026-12-02"
       }
     },
     "Mocho-Choshuenco": {
@@ -16124,6 +16306,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-02-27",
+        "frame_asc": "2026-02-27",
+        "frame_desc": "2026-12-02",
+        "serie": "2026-02-27",
+        "ultimo_dato": "2026-12-02"
       }
     },
     "Carran - Los Venados": {
@@ -16745,6 +16934,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-05-05",
+        "frame_asc": "2026-02-27",
+        "frame_desc": "2026-12-02",
+        "serie": "2026-12-02",
+        "ultimo_dato": "2026-12-02"
       }
     },
     "Puyehue - Cordon Caulle": {
@@ -17354,6 +17550,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-05-22",
+        "frame_asc": "2026-02-27",
+        "frame_desc": "2026-12-02",
+        "serie": "2026-05-22",
+        "ultimo_dato": "2026-12-02"
       }
     },
     "Antillanca - Casablanca": {
@@ -17975,6 +18178,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-05-05",
+        "frame_asc": "2026-05-22",
+        "frame_desc": "2026-12-02",
+        "serie": "2026-12-02",
+        "ultimo_dato": "2026-12-02"
       }
     },
     "Osorno": {
@@ -18596,6 +18806,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-08-16",
+        "frame_asc": "2026-05-22",
+        "frame_desc": "2026-12-02",
+        "serie": "2026-12-02",
+        "ultimo_dato": "2026-12-02"
       }
     },
     "Calbuco": {
@@ -19205,6 +19422,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-05-22",
+        "frame_asc": "2026-05-22",
+        "frame_desc": "2026-12-02",
+        "serie": "2026-05-22",
+        "ultimo_dato": "2026-12-02"
       }
     },
     "Hornopiren": {
@@ -19799,6 +20023,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-11-20",
+        "frame_asc": "2026-05-22",
+        "frame_desc": "2026-11-20",
+        "serie": "2026-11-20",
+        "ultimo_dato": "2026-11-20"
       }
     },
     "Huequi": {
@@ -20393,6 +20624,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-11-20",
+        "frame_asc": "2026-05-22",
+        "frame_desc": "2026-11-20",
+        "serie": "2026-11-20",
+        "ultimo_dato": "2026-11-20"
       }
     },
     "Michinmahuida": {
@@ -20987,6 +21225,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-11-20",
+        "frame_asc": "2026-05-22",
+        "frame_desc": "2026-11-20",
+        "serie": "2026-11-20",
+        "ultimo_dato": "2026-11-20"
       }
     },
     "Chaiten": {
@@ -21581,6 +21826,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-11-20",
+        "frame_asc": "2026-05-22",
+        "frame_desc": "2026-11-20",
+        "serie": "2026-11-20",
+        "ultimo_dato": "2026-11-20"
       }
     },
     "Corcovado": {
@@ -22175,6 +22427,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-11-20",
+        "frame_asc": "2026-05-22",
+        "frame_desc": "2026-11-20",
+        "serie": "2026-11-20",
+        "ultimo_dato": "2026-11-20"
       }
     },
     "Yate": {
@@ -22769,6 +23028,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-11-20",
+        "frame_asc": "2026-05-22",
+        "frame_desc": "2026-11-20",
+        "serie": "2026-11-20",
+        "ultimo_dato": "2026-11-20"
       }
     },
     "Melimoyu": {
@@ -23408,6 +23674,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-08-16",
+        "frame_asc": "2026-10-25",
+        "frame_desc": "2026-08-16",
+        "serie": "2021-12-03",
+        "ultimo_dato": "2026-10-25"
       }
     },
     "Mentolat": {
@@ -24047,6 +24320,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-08-16",
+        "frame_asc": "2026-10-25",
+        "frame_desc": "2026-08-16",
+        "serie": "2021-12-03",
+        "ultimo_dato": "2026-10-25"
       }
     },
     "Maca": {
@@ -24686,6 +24966,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-08-16",
+        "frame_asc": "2026-08-07",
+        "frame_desc": "2026-08-16",
+        "serie": "2021-11-21",
+        "ultimo_dato": "2026-08-16"
       }
     },
     "Cay": {
@@ -25328,6 +25615,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-08-16",
+        "frame_asc": "2026-08-07",
+        "frame_desc": "2026-08-16",
+        "serie": "2021-12-03",
+        "ultimo_dato": "2026-08-16"
       }
     },
     "Hudson": {
@@ -25943,6 +26237,13 @@
           }
         ],
         "timeseries": true
+      },
+      "frescura": {
+        "comet_ifg": "2026-08-29",
+        "frame_asc": "2026-11-18",
+        "frame_desc": "2026-07-29",
+        "serie": "2026-08-29",
+        "ultimo_dato": "2026-11-18"
       }
     }
   },

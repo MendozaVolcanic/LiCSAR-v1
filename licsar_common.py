@@ -194,3 +194,44 @@ def guardar_catalog(catalog: dict) -> None:
         json.dumps(catalog, indent=2, ensure_ascii=False), encoding="utf-8"
     )
     print(f"\nCatálogo actualizado: {CATALOG_PATH}")
+
+
+# ---------------------------------------------------------------------------
+# Frescura de los datos
+# ---------------------------------------------------------------------------
+# Por qué existe: COMET-LiCS procesa cada frame Sentinel-1 cuando le toca en su
+# cola, y algunos frames se atrasan meses. El workflow diario puede pasar en
+# verde sin que llegue ningún par nuevo. Este bloque deja en el catálogo la
+# fecha de la última adquisición de cada fuente, para que el dashboard muestre
+# cuán viejo es lo que se está mirando. Los días de antigüedad NO se guardan:
+# se calculan en el navegador, porque un número congelado en el JSON envejece.
+
+def _fecha_fin_par(par: str | None) -> str | None:
+    """'20260804_20260816' -> '2026-08-16' (fecha de la segunda adquisición)."""
+    if not par or "_" not in par:
+        return None
+    fin = par.split("_")[-1]
+    if len(fin) != 8 or not fin.isdigit():
+        return None
+    return f"{fin[:4]}-{fin[4:6]}-{fin[6:]}"
+
+
+def calcular_frescura(vol: dict, ts_dates: list[str] | None) -> dict:
+    """Última fecha de adquisición por fuente, en ISO (AAAA-MM-DD) o None.
+
+    comet_ifg : último par de los recortes COMET que muestra la ficha.
+    frame_asc / frame_desc : último par de los frames LiCSAR completos.
+    serie : última fecha de la serie temporal LiCSBAS.
+    ultimo_dato : la más reciente de todas.
+    """
+    ifgs = (vol.get("comet") or {}).get("interferogramas") or []
+    fechas_comet = [f for f in (_fecha_fin_par(i.get("par")) for i in ifgs) if f]
+    out = {
+        "comet_ifg": max(fechas_comet) if fechas_comet else None,
+        "frame_asc": _fecha_fin_par((vol.get("ascendente") or {}).get("par_fechas")),
+        "frame_desc": _fecha_fin_par((vol.get("descendente") or {}).get("par_fechas")),
+        "serie": max(ts_dates) if ts_dates else None,
+    }
+    todas = [f for f in out.values() if f]
+    out["ultimo_dato"] = max(todas) if todas else None
+    return out

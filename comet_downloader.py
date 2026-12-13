@@ -46,6 +46,7 @@ from licsar_common import (
     fetch_json,
     cargar_comet_frames,
     mapear_volcanes,
+    calcular_frescura,
 )
 
 DOCS_DIR.mkdir(parents=True, exist_ok=True)
@@ -323,6 +324,17 @@ def main():
             ts_marcados += 1
     if ts_marcados:
         print(f"  Flags timeseries re-marcados: {ts_marcados} volcanes")
+
+    # 4b. Frescura: fecha de la última adquisición por fuente (ver licsar_common)
+    for nombre, vol in catalog.get("volcanes", {}).items():
+        ts_path = DOCS_DIR / safe_dir_name(nombre) / "timeseries.json"
+        ts_dates = None
+        if ts_path.exists():
+            try:
+                ts_dates = json.loads(ts_path.read_text(encoding="utf-8")).get("dates")
+            except (OSError, ValueError) as e:
+                print(f"  [frescura] {nombre}: timeseries.json ilegible ({e})")
+        vol["frescura"] = calcular_frescura(vol, ts_dates)
 
     # 5. Guardar catálogo
     print(f"[4/4] Guardando catálogo...")

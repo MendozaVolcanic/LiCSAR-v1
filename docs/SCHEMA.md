@@ -55,6 +55,26 @@ sobre `catalog.json` (deben **mergear**, no sobrescribir, el bloque `comet`).
 - `timeseries_downloader.py` → setea `comet.{key,frame,timeseries}`.
 - Nunca reemplazar el dict `comet` entero (se perderían flags de otro script).
 
+**Bloque `frescura`** (por volcán, lo escribe `comet_downloader.py` en cada run diario,
+función `calcular_frescura` de `licsar_common.py`). Última fecha de adquisición por fuente,
+en `AAAA-MM-DD` o `null`:
+
+```jsonc
+"frescura": {
+  "comet_ifg":  "2026-02-27",   // último par de los recortes COMET (lo que muestra la ficha)
+  "frame_asc":  "2026-02-27",   // último par del frame LiCSAR ascendente
+  "frame_desc": "2026-08-16",   // último par del frame LiCSAR descendente
+  "serie":      "2026-02-27",   // última fecha de la serie LiCSBAS
+  "ultimo_dato":"2026-08-16"    // la más reciente de las anteriores
+}
+```
+
+Por qué: COMET-LiCS procesa cada frame a su ritmo y algunos se atrasan meses, mientras el
+workflow sigue en verde. No se guardan días de antigüedad: el dashboard los calcula contra la
+fecha de hoy (umbrales: hasta 30 d al día, 30 a 120 d con atraso, más de 120 d sin datos
+recientes). `comet.resumen.dias_latencia` queda congelado el día de la descarga y no debe
+usarse para frescura.
+
 ---
 
 ## `docs/licsar/{Volcán}/timeseries.json` (producto derivado)
