@@ -52,7 +52,9 @@ sobre `catalog.json` (deben **mergear**, no sobrescribir, el bloque `comet`).
 - `licsar_downloader.py` → escribe `ascendente`/`descendente` (PNGs del frame completo).
 - `comet_downloader.py` → mergea `comet.{key,frame,total_interferogramas,interferogramas,prob_*}`
   y re-marca `comet.timeseries=true` escaneando archivos en disco.
-- `timeseries_downloader.py` → setea `comet.{key,frame,timeseries}`.
+- `timeseries_downloader.py` → setea `comet.{key,timeseries,frame_serie}` (y `comet.frame` solo si falta).
+- `comet.frame` lo elige `comet_downloader.py`: entre los frames del volcán (sin `_dev`, ≥100 KB), el de
+  **última adquisición más reciente**, no el de mayor tamaño. Si cambia, re-descarga los JPG.
 - Nunca reemplazar el dict `comet` entero (se perderían flags de otro script).
 
 **Bloque `frescura`** (por volcán, lo escribe `comet_downloader.py` en cada run diario,

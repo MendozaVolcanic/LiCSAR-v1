@@ -38,3 +38,32 @@ def test_ignora_pares_malformados():
     assert f["comet_ifg"] == "2026-01-13"
     assert f["frame_asc"] is None
     assert f["ultimo_dato"] == "2026-01-13"
+
+
+# --- Elección de frame COMET ------------------------------------------------
+from licsar_common import candidatos_frame, elegir_frame
+
+
+def test_candidatos_excluye_dev_y_frames_minusculos():
+    frames = [{"id": "083D_A", "size": 900_000}, {"id": "083D_A_dev", "size": 0},
+              {"id": "018A_B", "size": 13_000}, {"id": "018A_C", "size": 800_000}]
+    assert [f["id"] for f in candidatos_frame(frames)] == ["083D_A", "018A_C"]
+
+
+def test_candidatos_sin_ninguno_grande_devuelve_el_mayor():
+    frames = [{"id": "X", "size": 13_000}, {"id": "Y", "size": 14_000}]
+    assert [f["id"] for f in candidatos_frame(frames)] == ["Y"]
+
+
+def test_elegir_frame_prefiere_la_ultima_adquisicion_mas_reciente():
+    # Caso real San José: 083D pesa más pero está detenido en mayo; 018A llega a septiembre.
+    cands = [({"id": "083D", "size": 928_750}, "2026-05-17"),
+             ({"id": "018A", "size": 920_925}, "2026-09-04")]
+    assert elegir_frame(cands)["id"] == "018A"
+
+
+def test_elegir_frame_empate_desempata_por_tamano_y_tolera_sin_fecha():
+    cands = [({"id": "A", "size": 1}, "2026-09-04"), ({"id": "B", "size": 2}, "2026-09-04"),
+             ({"id": "C", "size": 9}, None)]
+    assert elegir_frame(cands)["id"] == "B"
+    assert elegir_frame([({"id": "C", "size": 9}, None)])["id"] == "C"

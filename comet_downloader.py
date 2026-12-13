@@ -47,6 +47,8 @@ from licsar_common import (
     cargar_comet_frames,
     mapear_volcanes,
     calcular_frescura,
+    candidatos_frame,
+    elegir_frame,
 )
 
 DOCS_DIR.mkdir(parents=True, exist_ok=True)
@@ -91,21 +93,39 @@ def descargar_jpg(url: str, dest: Path) -> bool:
 # Procesamiento por volcán
 # ---------------------------------------------------------------------------
 
-def procesar_volcan_comet(nombre: str, comet_key: str, frames: list) -> dict | None:
-    """Procesa un volcán: descarga interferogramas y probabilidad desde COMET."""
+def procesar_volcan_comet(nombre: str, comet_key: str, frames: list,
+                          frame_previo: str | None = None) -> dict | None:
+    """Procesa un volcán: descarga interferogramas y probabilidad desde COMET.
+
+    frame_previo: frame usado en el run anterior. Si cambia, se re-descargan los JPG:
+    se nombran solo por par de fechas y dos frames de la misma pista comparten fechas.
+    """
     if not frames:
         print(f"  Sin frames en COMET")
         return None
 
-    # Seleccionar frame principal (el de mayor tamaño = más datos)
-    frame = max(frames, key=lambda f: f.get("size", 0))
+    # Seleccionar frame: el de última adquisición más reciente (ver licsar_common.elegir_frame).
+    # Se pide el listado de pares de cada candidato; el del elegido se reutiliza abajo.
+    evaluados = []
+    datos_por_frame = {}
+    for cand in candidatos_frame(frames):
+        url = f"{COMET_DATA_BASE}/licsar_data/{REGION}/{comet_key}_{cand['id']}.json"
+        data = fetch_json(url)
+        time.sleep(DELAY)
+        fechas = (data or {}).get("dates") or []
+        ultima = fechas[-1].split(" - ")[-1] if fechas else None
+        datos_por_frame[cand["id"]] = data
+        evaluados.append((cand, ultima))
+        print(f"    candidato {cand['id']}: último par {ultima or 'sin datos'}")
+    frame = elegir_frame(evaluados)
     frame_id = frame["id"]
     print(f"  Frame COMET: {frame_id} (size={frame.get('size', 0)//1024}KB)")
+    forzar = frame_previo is not None and frame_previo != frame_id
+    if forzar:
+        print(f"  Cambio de frame {frame_previo} -> {frame_id}: se re-descargan las imágenes")
 
     # --- Interferogramas ---
-    licsar_url = f"{COMET_DATA_BASE}/licsar_data/{REGION}/{comet_key}_{frame_id}.json"
-    licsar_data = fetch_json(licsar_url)
-    time.sleep(DELAY)
+    licsar_data = datos_por_frame.get(frame_id)
 
     interferogramas = []
     if licsar_data and licsar_data.get("count", 0) > 0:
@@ -133,7 +153,7 @@ def procesar_volcan_comet(nombre: str, comet_key: str, frames: list) -> dict | N
             dest = volcan_dir / f"{par_clean}.jpg"
             img_url = f"{COMET_IMGS_BASE}/{REGION}/{comet_key}_{frame_id}/{img_name}"
 
-            if not dest.exists() or dest.stat().st_size < 100:
+            if forzar or not dest.exists() or dest.stat().st_size < 100:
                 ok = descargar_jpg(img_url, dest)
                 if ok:
                     descargados += 1
@@ -208,7 +228,7 @@ def procesar_volcan_comet(nombre: str, comet_key: str, frames: list) -> dict | N
                 dest = probmap_dir / f"{par_clean}.jpg"
                 img_url = f"{COMET_PROBMAP_BASE}/{REGION}/{comet_key}_{frame_id}/{img_name}"
 
-                if not dest.exists() or dest.stat().st_size < 100:
+                if forzar or not dest.exists() or dest.stat().st_size < 100:
                     ok = descargar_jpg(img_url, dest)
                     if ok:
                         pm_descargados += 1
@@ -299,7 +319,8 @@ def main():
 
     for i, (nombre, (comet_key, frames)) in enumerate(mapping.items(), 1):
         print(f"[{i}/{len(mapping)}] {nombre}")
-        resultado = procesar_volcan_comet(nombre, comet_key, frames)
+        previo = ((catalog.get("volcanes", {}).get(nombre) or {}).get("comet") or {}).get("frame")
+        resultado = procesar_volcan_comet(nombre, comet_key, frames, frame_previo=previo)
 
         if resultado:
             # Merge datos COMET con bloque existente (preserva flags como timeseries:true)

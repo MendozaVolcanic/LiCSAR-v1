@@ -235,3 +235,31 @@ def calcular_frescura(vol: dict, ts_dates: list[str] | None) -> dict:
     todas = [f for f in out.values() if f]
     out["ultimo_dato"] = max(todas) if todas else None
     return out
+
+
+# ---------------------------------------------------------------------------
+# Elección del frame COMET de cada volcán
+# ---------------------------------------------------------------------------
+# Un volcán aparece en 2 a 4 frames Sentinel-1 (pistas asc/desc distintas) y
+# COMET-LiCS los procesa a ritmos distintos. Antes se elegía el de mayor tamaño
+# (más historia), y eso dejó a Villarrica mostrando un frame detenido en febrero
+# mientras otro tenía pares de diciembre. Para monitoreo importa lo reciente: se
+# elige el frame cuya última adquisición es la más nueva. El mtime del catálogo
+# no sirve (COMET reprocesa frames sin agregar fechas), por eso se mira la fecha
+# del último par. Empates: el de mayor tamaño.
+
+TAMANO_MIN_FRAME = 100_000  # bytes; los menores son frames parciales o de prueba
+
+
+def candidatos_frame(frames: list[dict]) -> list[dict]:
+    """Frames elegibles: sin sufijo _dev y con tamaño suficiente."""
+    ok = [f for f in frames
+          if "_dev" not in f.get("id", "") and f.get("size", 0) >= TAMANO_MIN_FRAME]
+    if ok:
+        return ok
+    return [max(frames, key=lambda f: f.get("size", 0))] if frames else []
+
+
+def elegir_frame(candidatos: list[tuple[dict, str | None]]) -> dict:
+    """candidatos = [(frame, fecha_ultimo_par ISO o None)] -> frame elegido."""
+    return max(candidatos, key=lambda c: (c[1] or "", c[0].get("size", 0)))[0]

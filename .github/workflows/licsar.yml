@@ -122,17 +122,11 @@ jobs:
           if git diff --quiet --staged 2>/dev/null; then
             echo "Sin cambios nuevos"
           else
-            RESUMEN=$(python -c "
-          import json
-          try:
-              c = json.load(open('docs/licsar/catalog.json'))
-              vs = c.get('volcanes',{})
-              comet = sum(1 for v in vs.values() if v.get('comet',{}).get('interferogramas'))
-              total = len(vs)
-              print(f'{comet}/{total} volcanes COMET')
-          except: print('updated')
-          " 2>/dev/null || echo "updated")
-            git commit -m "auto: $RESUMEN — $(date +'%Y-%m-%d %H:%M UTC')"
+            # Resumen honesto: cuántos volcanes recibieron pares nuevos respecto del
+            # último commit (antes decía "42/43 volcanes COMET" aunque no llegara nada).
+            git show HEAD:docs/licsar/catalog.json > /tmp/catalog_previo.json 2>/dev/null || echo "{}" > /tmp/catalog_previo.json
+            RESUMEN=$(python reporte_frescura.py resumen-commit /tmp/catalog_previo.json docs/licsar/catalog.json 2>/dev/null || echo "updated")
+            git commit -m "auto: $RESUMEN, $(date +'%Y-%m-%d %H:%M UTC')"
             # Push con reintentos: rebase preservando NUESTROS cambios y push hasta 3 veces.
             # -X theirs en rebase = preferir la rama que se reaplica (la nuestra, el commit local).
             ok=0
@@ -147,6 +141,51 @@ jobs:
               exit 1
             fi
           fi
+
+      # Frames atrasados: un issue por frame COMET cuyo último interferograma supera
+      # 90 días (el atraso es del frame, todos sus volcanes se atrasan juntos). Se
+      # cierra solo cuando el frame se pone al día o deja de usarse.
+      - name: Revisar frames atrasados
+        if: ${{ github.event.inputs.solo_descubrimiento != 'true' }}
+        run: python reporte_frescura.py atrasados docs/licsar/catalog.json 90 > /tmp/atrasados.json
+        continue-on-error: true
+
+      - name: Issues por frame atrasado
+        if: ${{ github.event.inputs.solo_descubrimiento != 'true' }}
+        continue-on-error: true
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            let atrasados = [];
+            try { atrasados = JSON.parse(fs.readFileSync('/tmp/atrasados.json', 'utf8')); }
+            catch (e) { core.warning('Sin reporte de frames atrasados: ' + e.message); return; }
+            const etiqueta = 'frame-atrasado';
+            const abiertos = await github.paginate(github.rest.issues.listForRepo, {
+              owner: context.repo.owner, repo: context.repo.repo, state: 'open', labels: etiqueta });
+            const frameDe = t => (t.match(/frame (\S+)/) || [])[1];
+            const abiertosPorFrame = Object.fromEntries(abiertos.map(i => [frameDe(i.title), i]));
+            const vigentes = new Set(atrasados.map(a => a.frame));
+            for (const a of atrasados) {
+              if (abiertosPorFrame[a.frame]) continue;
+              await github.rest.issues.create({
+                owner: context.repo.owner, repo: context.repo.repo, labels: [etiqueta],
+                title: `Sin interferogramas nuevos: frame ${a.frame} (${a.volcanes.join(', ')})`,
+                body: `El último interferograma COMET del frame \`${a.frame}\` es del **${a.fecha}** ` +
+                      `(${a.dias} días al abrir este issue).\n\nVolcanes afectados: ${a.volcanes.join(', ')}.\n\n` +
+                      `El downloader ya elige, entre los frames de cada volcán, el de adquisición más ` +
+                      `reciente, así que el atraso viene de COMET-LiCS. Conviene revisar el frame en el ` +
+                      `portal COMET VolcanoDB. Este issue se cierra solo cuando el frame se pone al día.`
+              });
+            }
+            for (const [frame, issue] of Object.entries(abiertosPorFrame)) {
+              if (vigentes.has(frame)) continue;
+              await github.rest.issues.createComment({
+                owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number,
+                body: 'El frame ya tiene interferogramas de los últimos 90 días o dejó de usarse. Se cierra automáticamente.' });
+              await github.rest.issues.update({
+                owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, state: 'closed' });
+            }
 
       # Notificación: si algo crítico falló, abre un Issue para enterarse.
       - name: Notificar fallo
