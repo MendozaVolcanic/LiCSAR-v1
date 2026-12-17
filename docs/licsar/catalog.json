@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T00:48:37.857239+00:00",
+  "actualizado": "2026-12-17T14:12:36.744766+00:00",
   "fuente": "COMET LiCSAR (Sentinel-1 InSAR)",
   "url_base": "https://gws-access.jasmin.ac.uk/public/nceo_geohazards/LiCSAR_products",
   "nota": "Solo thumbnails PNG, no GeoTIFF completos",
@@ -8,7 +8,15 @@
       "nombre": "Taapaca",
       "lat": -18.109,
       "lon": -69.506,
-      "ascendente": null,
+      "ascendente": {
+        "track": 149,
+        "frame_id": "149A_10834_131313",
+        "par_fechas": "20261206_20261212",
+        "total_interferogramas": 3996,
+        "unw_disponible": true,
+        "coh_disponible": true,
+        "ruta_local": "licsar/Taapaca"
+      },
       "descendente": {
         "track": 54,
         "frame_id": "054D_10879_131313",
@@ -18,7 +26,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Taapaca"
       },
-      "actualizado": "2026-12-17T00:42:36.430039+00:00",
+      "actualizado": "2026-12-17T14:08:32.376444+00:00",
       "comet": {
         "key": "taapaca",
         "frame": "149A_10834_131313",
@@ -636,7 +644,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Parinacota"
       },
-      "actualizado": "2026-12-17T00:44:40.949937+00:00",
+      "actualizado": "2026-12-17T14:08:51.461039+00:00",
       "comet": {
         "key": "parinacota",
         "frame": "054D_10879_131313",
@@ -1251,8 +1259,16 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Guallatiri"
       },
-      "descendente": null,
-      "actualizado": "2026-12-17T00:45:57.417591+00:00",
+      "descendente": {
+        "track": 54,
+        "frame_id": "054D_10879_131313",
+        "par_fechas": "20260503_20260509",
+        "total_interferogramas": 2758,
+        "unw_disponible": true,
+        "coh_disponible": true,
+        "ruta_local": "licsar/Guallatiri"
+      },
+      "actualizado": "2026-12-17T14:09:04.949198+00:00",
       "comet": {
         "key": "guallatiri",
         "frame": "149A_10834_131313",
@@ -1852,9 +1868,25 @@
       "nombre": "Isluga",
       "lat": -19.167,
       "lon": -68.822,
-      "ascendente": null,
-      "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.855823+00:00",
+      "ascendente": {
+        "track": 149,
+        "frame_id": "149A_10834_131313",
+        "par_fechas": "20261206_20261212",
+        "total_interferogramas": 3996,
+        "unw_disponible": true,
+        "coh_disponible": true,
+        "ruta_local": "licsar/Isluga"
+      },
+      "descendente": {
+        "track": 54,
+        "frame_id": "054D_10879_131313",
+        "par_fechas": "20260503_20260509",
+        "total_interferogramas": 2758,
+        "unw_disponible": true,
+        "coh_disponible": true,
+        "ruta_local": "licsar/Isluga"
+      },
+      "actualizado": "2026-12-17T14:09:18.637265+00:00",
       "comet": {
         "key": "isluga",
         "frame": "054D_10879_131313",
@@ -2462,7 +2494,7 @@
       "lon": -68.56,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.855858+00:00",
+      "actualizado": "2026-12-17T14:09:32.214551+00:00",
       "comet": {
         "key": "irruputuncu",
         "frame": "149A_11032_131313",
@@ -3043,7 +3075,7 @@
       "lon": -68.179,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.855878+00:00",
+      "actualizado": "2026-12-17T14:10:02.747036+00:00",
       "comet": {
         "key": "ollague",
         "frame": "149A_11230_131313",
@@ -3651,7 +3683,7 @@
       "lon": -68.407,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.855893+00:00",
+      "actualizado": "2026-12-17T14:10:03.256775+00:00",
       "comet": {
         "key": "san_pedro_san_pablo",
         "frame": "149A_11230_131313",
@@ -4259,7 +4291,7 @@
       "lon": -67.736,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.855909+00:00",
+      "actualizado": "2026-12-17T14:10:03.767049+00:00",
       "comet": {
         "key": "lascar",
         "frame": "149A_11428_131313",
@@ -4861,7 +4893,7 @@
       "lon": -69.822,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.855923+00:00",
+      "actualizado": "2026-12-17T14:10:04.292665+00:00",
       "comet": {
         "key": "tupungatito",
         "frame": "120A_12286_131313",
@@ -5481,7 +5513,7 @@
       "lon": -69.897,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.855941+00:00",
+      "actualizado": "2026-12-17T14:10:04.823644+00:00",
       "comet": {
         "key": "san_jose",
         "frame": "083D_12440_131313",
@@ -6089,7 +6121,7 @@
       "lon": -70.349,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.855953+00:00",
+      "actualizado": "2026-12-17T14:10:05.352656+00:00",
       "comet": {
         "key": "tinguiririca",
         "frame": "083D_12440_131313",
@@ -6697,7 +6729,7 @@
       "lon": -70.572,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.855966+00:00",
+      "actualizado": "2026-12-17T14:10:05.889576+00:00",
       "comet": {
         "key": "planchon-peteroa",
         "frame": "018A_12472_131313",
@@ -7296,7 +7328,7 @@
       "lon": -70.748,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.855991+00:00",
+      "actualizado": "2026-12-17T14:10:06.415806+00:00",
       "comet": {
         "key": "descabezado_grande",
         "frame": "018A_12472_131313",
@@ -7895,7 +7927,7 @@
       "lon": -70.845,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856003+00:00"
+      "actualizado": "2026-12-17T14:10:06.943520+00:00"
     },
     "Laguna del Maule": {
       "nombre": "Laguna del Maule",
@@ -7903,7 +7935,7 @@
       "lon": -70.498,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856015+00:00",
+      "actualizado": "2026-12-17T14:10:07.465797+00:00",
       "comet": {
         "key": "laguna_del_maule",
         "frame": "083D_12636_131313",
@@ -8493,7 +8525,7 @@
       "lon": -71.17,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856028+00:00",
+      "actualizado": "2026-12-17T14:10:07.998667+00:00",
       "comet": {
         "key": "nevado_de_longavi",
         "frame": "018A_12668_131313",
@@ -9101,7 +9133,7 @@
       "lon": -71.378,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856040+00:00",
+      "actualizado": "2026-12-17T14:10:08.528338+00:00",
       "comet": {
         "key": "nevados_de_chillan",
         "frame": "083D_12636_131313",
@@ -9688,7 +9720,7 @@
       "lon": -71.341,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856052+00:00",
+      "actualizado": "2026-12-17T14:10:09.038775+00:00",
       "comet": {
         "key": "antuco",
         "frame": "091A_12777_131313",
@@ -10323,7 +10355,7 @@
       "lon": -71.168,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856064+00:00",
+      "actualizado": "2026-12-17T14:10:09.554122+00:00",
       "comet": {
         "key": "copahue",
         "frame": "091A_12777_131313",
@@ -10958,7 +10990,7 @@
       "lon": -71.461,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856076+00:00",
+      "actualizado": "2026-12-17T14:10:10.073691+00:00",
       "comet": {
         "key": "callaqui",
         "frame": "091A_12777_131313",
@@ -11593,7 +11625,7 @@
       "lon": -71.585,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856089+00:00",
+      "actualizado": "2026-12-17T14:10:10.594928+00:00",
       "comet": {
         "key": "lonquimay",
         "frame": "091A_12777_131313",
@@ -12228,7 +12260,7 @@
       "lon": -71.734,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856101+00:00",
+      "actualizado": "2026-12-17T14:10:11.121136+00:00",
       "comet": {
         "key": "llaima",
         "frame": "083D_12832_131313",
@@ -12827,7 +12859,7 @@
       "lon": -71.516,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856112+00:00",
+      "actualizado": "2026-12-17T14:10:11.642374+00:00",
       "comet": {
         "key": "sollipulli",
         "frame": "083D_12832_131313",
@@ -13426,7 +13458,7 @@
       "lon": -71.939,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856124+00:00",
+      "actualizado": "2026-12-17T14:10:12.175743+00:00",
       "comet": {
         "key": "villarrica",
         "frame": "164A_12971_071312",
@@ -14007,7 +14039,7 @@
       "lon": -71.703,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856137+00:00",
+      "actualizado": "2026-12-17T14:10:12.721275+00:00",
       "comet": {
         "key": "quetrupillan",
         "frame": "164A_12971_071312",
@@ -14588,7 +14620,7 @@
       "lon": -71.479,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856148+00:00",
+      "actualizado": "2026-12-17T14:10:13.246685+00:00",
       "comet": {
         "key": "lanin",
         "frame": "083D_13027_131313",
@@ -15193,7 +15225,7 @@
       "lon": -72.003,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856160+00:00",
+      "actualizado": "2026-12-17T14:10:13.768390+00:00",
       "comet": {
         "key": "mocho-choshuenco",
         "frame": "164A_12971_071312",
@@ -15774,7 +15806,7 @@
       "lon": -72.105,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856172+00:00",
+      "actualizado": "2026-12-17T14:10:14.297154+00:00",
       "comet": {
         "key": "carran_los_venados",
         "frame": "083D_13027_131313",
@@ -16379,7 +16411,7 @@
       "lon": -72.125,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856183+00:00",
+      "actualizado": "2026-12-17T14:10:14.852706+00:00",
       "comet": {
         "key": "puyehue_cordon_caulle",
         "frame": "164A_13146_131313",
@@ -16972,7 +17004,7 @@
       "lon": -72.153,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856195+00:00",
+      "actualizado": "2026-12-17T14:10:15.370779+00:00",
       "comet": {
         "key": "antillanca_group",
         "frame": "083D_13027_131313",
@@ -17577,7 +17609,7 @@
       "lon": -72.497,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856207+00:00",
+      "actualizado": "2026-12-17T14:10:15.882103+00:00",
       "comet": {
         "key": "osorno",
         "frame": "083D_13027_131313",
@@ -18182,7 +18214,7 @@
       "lon": -72.611,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856218+00:00",
+      "actualizado": "2026-12-17T14:10:16.408942+00:00",
       "comet": {
         "key": "calbuco",
         "frame": "164A_13146_131313",
@@ -18775,7 +18807,7 @@
       "lon": -72.431,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856230+00:00",
+      "actualizado": "2026-12-17T14:10:16.922977+00:00",
       "comet": {
         "key": "hornopiren",
         "frame": "083D_13222_131313",
@@ -19353,7 +19385,7 @@
       "lon": -72.578,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856241+00:00",
+      "actualizado": "2026-12-17T14:10:17.463546+00:00",
       "comet": {
         "key": "huequi",
         "frame": "083D_13222_131313",
@@ -19931,7 +19963,7 @@
       "lon": -72.44,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856253+00:00",
+      "actualizado": "2026-12-17T14:10:17.976512+00:00",
       "comet": {
         "key": "michinmahuida",
         "frame": "083D_13222_131313",
@@ -20509,7 +20541,7 @@
       "lon": -72.65,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856264+00:00",
+      "actualizado": "2026-12-17T14:10:18.520102+00:00",
       "comet": {
         "key": "chaiten",
         "frame": "083D_13222_131313",
@@ -21087,7 +21119,7 @@
       "lon": -72.79,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856275+00:00",
+      "actualizado": "2026-12-17T14:10:19.059844+00:00",
       "comet": {
         "key": "corcovado",
         "frame": "083D_13222_131313",
@@ -21665,7 +21697,7 @@
       "lon": -72.396,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856286+00:00",
+      "actualizado": "2026-12-17T14:10:19.585546+00:00",
       "comet": {
         "key": "yate",
         "frame": "083D_13222_131313",
@@ -22243,7 +22275,7 @@
       "lon": -72.857,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856297+00:00",
+      "actualizado": "2026-12-17T14:10:20.110981+00:00",
       "comet": {
         "key": "melimoyu",
         "frame": "083D_13416_131313",
@@ -22866,7 +22898,7 @@
       "lon": -73.082,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856309+00:00",
+      "actualizado": "2026-12-17T14:10:20.643845+00:00",
       "comet": {
         "key": "mentolat",
         "frame": "083D_13416_131313",
@@ -23489,7 +23521,7 @@
       "lon": -73.174,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856322+00:00",
+      "actualizado": "2026-12-17T14:10:21.170863+00:00",
       "comet": {
         "key": "maca",
         "frame": "083D_13416_131313",
@@ -24112,7 +24144,7 @@
       "lon": -72.984,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856361+00:00",
+      "actualizado": "2026-12-17T14:10:21.695737+00:00",
       "comet": {
         "key": "cay",
         "frame": "083D_13416_131313",
@@ -24738,7 +24770,7 @@
       "lon": -72.97,
       "ascendente": null,
       "descendente": null,
-      "actualizado": "2026-12-17T00:46:35.856376+00:00",
+      "actualizado": "2026-12-17T14:10:22.212660+00:00",
       "comet": {
         "key": "cerro_hudson",
         "frame": "010D_13610_131313",
