@@ -178,6 +178,19 @@
             height: 100%; color: var(--text-faint); font-size: 0.92rem; text-align: center; padding: var(--space-5);
         }
         .detalle-titulo { font-size: 1.5rem; font-weight: 700; color: var(--text); margin-bottom: var(--space-1); letter-spacing: -0.2px; }
+        /* Frescura: antigüedad del último interferograma */
+        .edad { flex: none; font-size: 0.66rem; font-weight: 700; padding: 1px 6px; margin-left: 4px;
+                border-radius: var(--radius-pill); white-space: nowrap; }
+        .edad-ok { background: var(--ok-bg); color: var(--ok); }
+        .edad-warn { background: var(--warn-bg); color: var(--warn); }
+        .edad-alert { background: rgba(255,107,99,0.15); color: var(--alert); }
+        .edad-sin { color: var(--text-faint); }
+        .frescura-resumen { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-4); font-size: 0.82rem; }
+        .frescura-resumen .edad { font-size: 0.82rem; padding: 3px 10px; }
+        .frescura-aviso { border-left: 3px solid var(--warn); background: var(--warn-bg); color: var(--text);
+                          padding: var(--space-3) var(--space-4); margin-bottom: var(--space-4);
+                          border-radius: 4px; font-size: 0.85rem; line-height: 1.45; }
+        .frescura-aviso.alert { border-left-color: var(--alert); background: rgba(255,107,99,0.12); }
         .detalle-sub { font-size: 0.82rem; color: var(--text-muted); margin-bottom: var(--space-5); }
 
         /* ===== Tarjeta base compartida ===== */
@@ -473,6 +486,48 @@ function tracksStr(v) {
     return partes.length ? partes.join(' | ') : 'Sin datos';
 }
 
+/* ===== Frescura =====
+   COMET-LiCS procesa cada frame Sentinel-1 a su ritmo y algunos se atrasan meses.
+   Los días se calculan aquí, contra la fecha de hoy, y no en el pipeline:
+   un número guardado en el JSON envejece sin que nadie lo note. */
+const FRESCURA_OK = 30, FRESCURA_WARN = 120;   // días
+function finPar(par) {
+    const m = /_(\d{4})(\d{2})(\d{2})$/.exec(par || '');
+    return m ? m[1] + '-' + m[2] + '-' + m[3] : null;
+}
+// Usa el bloque frescura del catálogo; si aún no existe, lo deriva igual que el pipeline.
+function getFrescura(v) {
+    if (v.frescura) return v.frescura;
+    const ifgs = (v.comet && v.comet.interferogramas) || [];
+    const fc = ifgs.map(i => finPar(i.par)).filter(Boolean).sort();
+    const f = {
+        comet_ifg: fc.length ? fc[fc.length - 1] : null,
+        frame_asc: finPar(v.ascendente && v.ascendente.par_fechas),
+        frame_desc: finPar(v.descendente && v.descendente.par_fechas),
+        serie: null
+    };
+    const todas = [f.comet_ifg, f.frame_asc, f.frame_desc].filter(Boolean).sort();
+    f.ultimo_dato = todas.length ? todas[todas.length - 1] : null;
+    return f;
+}
+function diasDesde(iso) {
+    if (!iso) return null;
+    const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+    const d = new Date(iso + 'T00:00:00');
+    return Math.round((hoy - d) / 86400000);
+}
+function edadClase(dias) {
+    if (dias == null) return 'sin';
+    if (dias <= FRESCURA_OK) return 'ok';
+    if (dias <= FRESCURA_WARN) return 'warn';
+    return 'alert';
+}
+function edadTexto(dias) {
+    if (dias == null) return '—';
+    if (dias < 60) return dias + ' d';
+    return (dias / 30.44).toFixed(0) + ' m';
+}
+
 function renderLista(volcanes) {
     const lista = document.getElementById('lista-panel');
     clearEl(lista);
@@ -511,6 +566,13 @@ function renderLista(volcanes) {
                 badge.title = 'Score ML COMET (sin validar): ' + (p * 100).toFixed(0) + '%';
                 row.appendChild(badge);
             }
+            const fr = getFrescura(v);
+            const dIfg = diasDesde(fr.comet_ifg);
+            const chip = el('span', 'edad edad-' + edadClase(dIfg), edadTexto(dIfg));
+            chip.title = fr.comet_ifg
+                ? 'Último interferograma COMET: ' + fr.comet_ifg + ' (hace ' + dIfg + ' días)'
+                : 'Sin interferogramas COMET';
+            row.appendChild(chip);
             lista.appendChild(row);
         }
     }
@@ -874,8 +936,24 @@ function renderDetalle(nombre) {
     panel.appendChild(el('div', 'detalle-titulo', nombre));
     var subParts = [];
     if (v.lat) subParts.push(v.lat.toFixed(3) + '\u00b0, ' + v.lon.toFixed(3) + '\u00b0');
-    if (v.actualizado) subParts.push('Actualizado: ' + (v.actualizado || '').slice(0,10));
+    // "Revisado" = cuándo corrió el pipeline; no es la fecha de los datos.
+    if (v.actualizado) subParts.push('Revisado: ' + (v.actualizado || '').slice(0,10));
     panel.appendChild(el('div', 'detalle-sub', subParts.join(' | ')));
+
+    const fr = getFrescura(v);
+    const dIfg = diasDesde(fr.comet_ifg);
+    if (dIfg != null && dIfg > FRESCURA_OK) {
+        let txt = 'El último interferograma COMET es del ' + fr.comet_ifg + ' (hace ' + dIfg +
+            ' días). La deformación posterior a esa fecha no está representada en los mapas de abajo.';
+        const dUlt = diasDesde(fr.ultimo_dato);
+        if (fr.ultimo_dato && fr.ultimo_dato > fr.comet_ifg) {
+            const fuente = fr.ultimo_dato === fr.serie ? 'la serie temporal LiCSBAS'
+                : fr.ultimo_dato === fr.frame_desc ? 'el frame LiCSAR descendente'
+                : 'el frame LiCSAR ascendente';
+            txt += ' Hay un dato más reciente en ' + fuente + ' (' + fr.ultimo_dato + ', hace ' + dUlt + ' días).';
+        }
+        panel.appendChild(el('div', 'frescura-aviso' + (dIfg > FRESCURA_WARN ? ' alert' : ''), txt));
+    }
 
     const basePath = 'licsar/' + nombre.replace(/ /g,'_').replace(/-/g,'_');
 
@@ -976,7 +1054,8 @@ var RESUMEN_COLS = [
     { key: 'velocity_cm_yr',  label: 'Vel LOS',          type: 'num' },
     { key: 'calidad',         label: 'Calidad',          type: 'text' },
     { key: 'coherencia',      label: 'Coherencia',       type: 'num' },
-    { key: 'dias_latencia',   label: 'Latencia (días)',  type: 'num' },
+    { key: 'dias_ifg',        label: 'Último ifg (días)', type: 'num' },
+    { key: 'dias_serie',      label: 'Serie (días)',     type: 'num' },
     { key: 'n_fechas',        label: 'Nº fechas',        type: 'num' }
 ];
 
@@ -995,7 +1074,11 @@ function filasResumen(volcanes) {
             vertical_cm_yr: r && r.vertical_cm_yr != null ? r.vertical_cm_yr : null,
             calidad: r && r.calidad != null ? r.calidad : null,
             coherencia: r && r.coherencia != null ? r.coherencia : null,
-            dias_latencia: r && r.dias_latencia != null ? r.dias_latencia : null,
+            dias_ifg: diasDesde(getFrescura(v).comet_ifg),
+            fecha_ifg: getFrescura(v).comet_ifg,
+            // La serie: fecha del catálogo si existe; si no, la latencia guardada (congelada) no sirve.
+            dias_serie: diasDesde(getFrescura(v).serie),
+            fecha_serie: getFrescura(v).serie,
             n_fechas: r && r.n_fechas != null ? r.n_fechas : null
         });
     }
@@ -1059,6 +1142,18 @@ function renderResumen() {
         'Volcanes sin resumen al final.'));
 
     var filas = ordenarFilas(filasResumen(catalogGlobal.volcanes));
+
+    // Conteo de frescura: cuántos volcanes tienen interferogramas recientes
+    var cnt = { ok: 0, warn: 0, alert: 0, sin: 0 };
+    filas.forEach(function(f) { cnt[edadClase(f.dias_ifg)]++; });
+    var fres = document.createElement('div');
+    fres.className = 'frescura-resumen';
+    fres.appendChild(el('span', 'edad edad-ok', cnt.ok + ' al día (≤' + FRESCURA_OK + ' d)'));
+    fres.appendChild(el('span', 'edad edad-warn', cnt.warn + ' con atraso (' + FRESCURA_OK + ' a ' + FRESCURA_WARN + ' d)'));
+    fres.appendChild(el('span', 'edad edad-alert', cnt.alert + ' sin datos recientes (>' + FRESCURA_WARN + ' d)'));
+    if (cnt.sin) fres.appendChild(el('span', 'edad edad-sin', cnt.sin + ' sin interferogramas'));
+    fres.title = 'Antigüedad del último interferograma COMET de cada volcán. Clic en "Último ifg" para ordenar.';
+    wrap.appendChild(fres);
 
     var scroll = document.createElement('div');
     scroll.className = 'resumen-table-scroll';
@@ -1147,14 +1242,20 @@ function renderResumen() {
         }
         tr.appendChild(tdCoh);
 
-        // Latencia (días)
-        var tdLat = document.createElement('td');
-        if (f.dias_latencia == null) { tdLat.className = 'cell-empty'; tdLat.textContent = '—'; }
-        else {
-            if (f.dias_latencia > 60) tdLat.className = 'cell-warn';
-            tdLat.textContent = String(f.dias_latencia);
-        }
-        tr.appendChild(tdLat);
+        // Antigüedad del último interferograma y de la serie (calculadas hoy)
+        [['dias_ifg', 'fecha_ifg'], ['dias_serie', 'fecha_serie']].forEach(function(k) {
+            var td = document.createElement('td');
+            var d = f[k[0]];
+            if (d == null) { td.className = 'cell-empty'; td.textContent = '—'; }
+            else {
+                var c = edadClase(d);
+                if (c === 'alert') td.className = 'cell-alert';
+                else if (c === 'warn') td.className = 'cell-warn';
+                td.textContent = String(d);
+                td.title = f[k[1]];
+            }
+            tr.appendChild(td);
+        });
 
         // Nº fechas
         var tdN = document.createElement('td');
@@ -1218,6 +1319,7 @@ async function cargar() {
         document.getElementById('header-meta').textContent =
             (catalogGlobal.actualizado||'').slice(0,10) + ' | ' + conDatos + '/' + n + ' volcanes | ' + conComet + ' con COMET';
         renderLista(catalogGlobal.volcanes);
+        if (!seleccionado) mostrarResumen();   // la portada muestra el resumen con la frescura
     } catch (e) {
         document.getElementById('lista-panel').textContent =
             'Sin catálogo. Ejecuta: python frame_finder.py && python licsar_downloader.py && python comet_downloader.py';

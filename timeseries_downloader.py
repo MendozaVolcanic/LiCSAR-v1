@@ -922,7 +922,12 @@ def main() -> int:
             vol = catalog.setdefault("volcanes", {}).setdefault(nombre, {"nombre": nombre})
             comet_block = vol.setdefault("comet", {})
             comet_block["key"] = comet_key
-            comet_block["frame"] = frame_id
+            # El frame de la serie va en su propio campo: comet.frame es el de los
+            # recortes COMET (lo elige comet_downloader por fecha más reciente) y pisarlo
+            # desalinea la ficha y fuerza re-descargas de imágenes.
+            if not comet_block.get("frame"):
+                comet_block["frame"] = frame_id
+            comet_block["frame_serie"] = res.get("frame", frame_id)
             comet_block["timeseries"] = True
             # Resumen de métricas clave en el catálogo (para el panel de ranking,
             # que así lee un solo archivo en vez de 42 timeseries.json).
