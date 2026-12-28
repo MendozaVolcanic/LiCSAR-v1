@@ -1,14 +1,14 @@
 {
   "volcan": "Irruputuncu",
   "frame": "149A_11032_131313",
-  "actualizado": "2026-12-21T16:48:35.659447+00:00",
+  "actualizado": "2026-12-28T17:53:40.805692+00:00",
   "fuente": "COMET LiCSBAS x100 filt (serie/velocidad calculadas por LiCSAR-v1)",
   "n_fechas": 449,
   "rango_fechas": [
     "2014-10-27",
     "2026-10-13"
   ],
-  "dias_latencia": 69,
+  "dias_latencia": 76,
   "roi": {
     "row_min": 39,
     "row_max": 60,

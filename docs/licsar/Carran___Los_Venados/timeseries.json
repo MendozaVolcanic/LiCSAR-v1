@@ -1,14 +1,14 @@
 {
   "volcan": "Carran - Los Venados",
   "frame": "164A_13146_131313",
-  "actualizado": "2026-12-21T16:51:50.151099+00:00",
+  "actualizado": "2026-12-28T17:57:24.709093+00:00",
   "fuente": "COMET LiCSBAS x100 filt (serie/velocidad calculadas por LiCSAR-v1)",
   "n_fechas": 320,
   "rango_fechas": [
     "2015-01-08",
     "2026-05-22"
   ],
-  "dias_latencia": 213,
+  "dias_latencia": 220,
   "roi": {
     "row_min": 22,
     "row_max": 67,

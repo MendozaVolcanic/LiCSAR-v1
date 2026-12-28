@@ -1,14 +1,14 @@
 {
   "volcan": "Callaqui",
   "frame": "091A_12777_131313",
-  "actualizado": "2026-12-21T16:50:47.644256+00:00",
+  "actualizado": "2026-12-28T17:56:10.739966+00:00",
   "fuente": "COMET LiCSBAS x100 filt (serie/velocidad calculadas por LiCSAR-v1)",
   "n_fechas": 257,
   "rango_fechas": [
     "2014-10-11",
     "2026-11-26"
   ],
-  "dias_latencia": 25,
+  "dias_latencia": 32,
   "roi": {
     "row_min": 26,
     "row_max": 71,
@@ -822,14 +822,14 @@
     },
     "descendente": {
       "frame": "083D_12832_131313",
-      "velocity_los_cm_yr": -0.004,
-      "px": 143,
+      "velocity_los_cm_yr": -0.006,
+      "px": 116,
       "e": 0.61,
       "u": 0.77
     }
   },
   "descomposicion": {
-    "vertical_cm_yr": -0.019,
-    "este_cm_yr": 0.018
+    "vertical_cm_yr": -0.021,
+    "este_cm_yr": 0.016
   }
 }

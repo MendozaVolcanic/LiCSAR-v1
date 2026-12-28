@@ -1,14 +1,14 @@
 {
   "volcan": "Isluga",
   "frame": "149A_11032_131313",
-  "actualizado": "2026-12-21T16:48:19.931333+00:00",
+  "actualizado": "2026-12-28T17:53:24.159338+00:00",
   "fuente": "COMET LiCSBAS x100 filt (serie/velocidad calculadas por LiCSAR-v1)",
   "n_fechas": 425,
   "rango_fechas": [
     "2014-10-27",
     "2026-10-13"
   ],
-  "dias_latencia": 69,
+  "dias_latencia": 76,
   "roi": {
     "row_min": 36,
     "row_max": 57,

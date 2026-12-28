@@ -1,14 +1,14 @@
 {
   "volcan": "Sollipulli",
   "frame": "091A_12777_131313",
-  "actualizado": "2026-12-21T16:51:13.517758+00:00",
+  "actualizado": "2026-12-28T17:56:41.378605+00:00",
   "fuente": "COMET LiCSBAS x100 filt (serie/velocidad calculadas por LiCSAR-v1)",
   "n_fechas": 255,
   "rango_fechas": [
     "2014-10-11",
     "2026-11-26"
   ],
-  "dias_latencia": 25,
+  "dias_latencia": 32,
   "roi": {
     "row_min": 37,
     "row_max": 58,
@@ -816,14 +816,14 @@
     },
     "descendente": {
       "frame": "083D_12832_131313",
-      "velocity_los_cm_yr": 0.033,
+      "velocity_los_cm_yr": 0.032,
       "px": 149,
       "e": 0.587,
       "u": 0.79
     }
   },
   "descomposicion": {
-    "vertical_cm_yr": 0.028,
-    "este_cm_yr": 0.019
+    "vertical_cm_yr": 0.027,
+    "este_cm_yr": 0.018
   }
 }

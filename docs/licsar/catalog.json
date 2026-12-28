@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T23:03:41.156280+00:00",
+  "actualizado": "2026-12-28T17:59:39.941859+00:00",
   "fuente": "COMET LiCSAR (Sentinel-1 InSAR)",
   "url_base": "https://gws-access.jasmin.ac.uk/public/nceo_geohazards/LiCSAR_products",
   "nota": "Solo thumbnails PNG, no GeoTIFF completos",
@@ -26,7 +26,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Taapaca"
       },
-      "actualizado": "2026-12-24T23:32:59.349211+00:00",
+      "actualizado": "2026-12-28T17:35:57.547824+00:00",
       "comet": {
         "key": "taapaca",
         "frame": "054D_10879_131313",
@@ -625,7 +625,16 @@
             "imagen": "probmap/20260503_20260509.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "054D_10879_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.011,
+          "vertical_cm_yr": -0.016,
+          "calidad": "significativa",
+          "dias_latencia": 233,
+          "coherencia": 0.607,
+          "n_fechas": 410
+        }
       },
       "frescura": {
         "comet_ifg": "2026-02-20",
@@ -657,7 +666,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Parinacota"
       },
-      "actualizado": "2026-12-24T23:33:19.334602+00:00",
+      "actualizado": "2026-12-28T17:36:17.608563+00:00",
       "comet": {
         "key": "parinacota",
         "frame": "054D_10879_131313",
@@ -1256,7 +1265,16 @@
             "imagen": "probmap/20260503_20260509.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "054D_10879_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.004,
+          "vertical_cm_yr": -0.016,
+          "calidad": "significativa",
+          "dias_latencia": 233,
+          "coherencia": 0.552,
+          "n_fechas": 410
+        }
       },
       "frescura": {
         "comet_ifg": "2026-02-20",
@@ -1288,7 +1306,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Guallatiri"
       },
-      "actualizado": "2026-12-24T23:33:34.312664+00:00",
+      "actualizado": "2026-12-28T17:36:33.332429+00:00",
       "comet": {
         "key": "guallatiri",
         "frame": "054D_10879_131313",
@@ -1887,7 +1905,16 @@
             "imagen": "probmap/20260503_20260509.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "054D_10879_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.029,
+          "vertical_cm_yr": -0.03,
+          "calidad": "significativa",
+          "dias_latencia": 233,
+          "coherencia": 0.582,
+          "n_fechas": 409
+        }
       },
       "frescura": {
         "comet_ifg": "2026-02-20",
@@ -1919,7 +1946,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Isluga"
       },
-      "actualizado": "2026-12-24T23:33:47.983091+00:00",
+      "actualizado": "2026-12-28T17:36:46.734944+00:00",
       "comet": {
         "key": "isluga",
         "frame": "149A_11032_131313",
@@ -2491,7 +2518,16 @@
             "imagen": "probmap/20261001_20261013.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "149A_11032_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.006,
+          "vertical_cm_yr": -0.013,
+          "calidad": "significativa",
+          "dias_latencia": 76,
+          "coherencia": 0.922,
+          "n_fechas": 425
+        }
       },
       "frescura": {
         "comet_ifg": "2026-10-13",
@@ -2523,7 +2559,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Irruputuncu"
       },
-      "actualizado": "2026-12-24T23:34:01.013728+00:00",
+      "actualizado": "2026-12-28T17:37:02.609208+00:00",
       "comet": {
         "key": "irruputuncu",
         "frame": "149A_11032_131313",
@@ -3095,7 +3131,16 @@
             "imagen": "probmap/20261001_20261013.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "149A_11032_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.001,
+          "vertical_cm_yr": -0.0,
+          "calidad": "significativa",
+          "dias_latencia": 76,
+          "coherencia": 0.73,
+          "n_fechas": 449
+        }
       },
       "frescura": {
         "comet_ifg": "2026-10-13",
@@ -3127,7 +3172,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Ollague"
       },
-      "actualizado": "2026-12-24T23:34:19.217445+00:00",
+      "actualizado": "2026-12-28T17:37:20.741000+00:00",
       "comet": {
         "key": "ollague",
         "frame": "149A_11032_131313",
@@ -3699,7 +3744,16 @@
             "imagen": "probmap/20261001_20261013.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "149A_11032_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.012,
+          "vertical_cm_yr": -0.013,
+          "calidad": "significativa",
+          "dias_latencia": 76,
+          "coherencia": 0.829,
+          "n_fechas": 449
+        }
       },
       "frescura": {
         "comet_ifg": "2026-10-13",
@@ -3731,7 +3785,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/San_Pedro"
       },
-      "actualizado": "2026-12-24T23:34:33.852621+00:00",
+      "actualizado": "2026-12-28T17:37:34.005565+00:00",
       "comet": {
         "key": "san_pedro_san_pablo",
         "frame": "149A_11230_131313",
@@ -4330,7 +4384,16 @@
             "imagen": "probmap/20261130_20261206.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "149A_11230_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.021,
+          "vertical_cm_yr": -0.02,
+          "calidad": "significativa",
+          "dias_latencia": 22,
+          "coherencia": 0.717,
+          "n_fechas": 470
+        }
       },
       "frescura": {
         "comet_ifg": "2026-04-27",
@@ -4362,7 +4425,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Lascar"
       },
-      "actualizado": "2026-12-24T23:34:57.214390+00:00",
+      "actualizado": "2026-12-28T17:37:57.001251+00:00",
       "comet": {
         "key": "lascar",
         "frame": "083D_11452_131313",
@@ -4940,7 +5003,16 @@
             "imagen": "probmap/20261126_20261208.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_11452_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.014,
+          "vertical_cm_yr": -0.018,
+          "calidad": "significativa",
+          "dias_latencia": 20,
+          "coherencia": 0.547,
+          "n_fechas": 223
+        }
       },
       "frescura": {
         "comet_ifg": "2026-12-08",
@@ -4972,7 +5044,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Tupungatito"
       },
-      "actualizado": "2026-12-24T23:35:14.085522+00:00",
+      "actualizado": "2026-12-28T17:38:16.114059+00:00",
       "comet": {
         "key": "tupungatito",
         "frame": "083D_12440_131313",
@@ -5571,7 +5643,16 @@
             "imagen": "probmap/20260717_20260723.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_12440_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.011,
+          "vertical_cm_yr": null,
+          "calidad": "significativa",
+          "dias_latencia": 158,
+          "coherencia": 0.185,
+          "n_fechas": 433
+        }
       },
       "frescura": {
         "comet_ifg": "2026-05-17",
@@ -5603,7 +5684,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/San_Jose"
       },
-      "actualizado": "2026-12-24T23:35:34.853595+00:00",
+      "actualizado": "2026-12-28T17:38:36.739553+00:00",
       "comet": {
         "key": "san_jose",
         "frame": "018A_12472_131313",
@@ -6193,7 +6274,16 @@
             "imagen": "probmap/20261209_20261215.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "018A_12472_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.008,
+          "vertical_cm_yr": -0.011,
+          "calidad": "significativa",
+          "dias_latencia": 13,
+          "coherencia": 0.192,
+          "n_fechas": 384
+        }
       },
       "frescura": {
         "comet_ifg": "2026-09-04",
@@ -6225,7 +6315,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Tinguiririca"
       },
-      "actualizado": "2026-12-24T23:35:53.759571+00:00",
+      "actualizado": "2026-12-28T17:38:57.242740+00:00",
       "comet": {
         "key": "tinguiririca",
         "frame": "018A_12472_131313",
@@ -6815,7 +6905,16 @@
             "imagen": "probmap/20261209_20261215.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "018A_12472_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.017,
+          "vertical_cm_yr": -0.023,
+          "calidad": "significativa",
+          "dias_latencia": 13,
+          "coherencia": 0.243,
+          "n_fechas": 382
+        }
       },
       "frescura": {
         "comet_ifg": "2026-09-04",
@@ -6847,7 +6946,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Planchon_Peteroa"
       },
-      "actualizado": "2026-12-24T23:36:12.860914+00:00",
+      "actualizado": "2026-12-28T17:39:17.782580+00:00",
       "comet": {
         "key": "planchon-peteroa",
         "frame": "018A_12472_131313",
@@ -7437,7 +7536,16 @@
             "imagen": "probmap/20261209_20261215.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "018A_12472_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.012,
+          "vertical_cm_yr": -0.018,
+          "calidad": "significativa",
+          "dias_latencia": 13,
+          "coherencia": 0.274,
+          "n_fechas": 383
+        }
       },
       "frescura": {
         "comet_ifg": "2026-09-04",
@@ -7469,7 +7577,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Descabezado_Grande"
       },
-      "actualizado": "2026-12-24T23:36:28.093283+00:00",
+      "actualizado": "2026-12-28T17:39:33.556842+00:00",
       "comet": {
         "key": "descabezado_grande",
         "frame": "091A_12595_081313",
@@ -8053,7 +8161,16 @@
             "imagen": "probmap/20260927_20261009.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "091A_12595_081313",
+        "resumen": {
+          "velocity_cm_yr": -0.032,
+          "vertical_cm_yr": null,
+          "calidad": "significativa",
+          "dias_latencia": 80,
+          "coherencia": 0.971,
+          "n_fechas": 252
+        }
       },
       "frescura": {
         "comet_ifg": "2026-10-09",
@@ -8085,7 +8202,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Tatara_San_Pedro"
       },
-      "actualizado": "2026-12-24T23:36:43.371352+00:00",
+      "actualizado": "2026-12-28T17:39:53.044752+00:00",
       "frescura": {
         "comet_ifg": null,
         "frame_asc": "2026-12-21",
@@ -8116,7 +8233,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Laguna_del_Maule"
       },
-      "actualizado": "2026-12-24T23:36:58.049559+00:00",
+      "actualizado": "2026-12-28T17:40:13.319842+00:00",
       "comet": {
         "key": "laguna_del_maule",
         "frame": "018A_12668_131313",
@@ -8694,7 +8811,16 @@
             "imagen": "probmap/20261209_20261221.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "018A_12668_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.839,
+          "vertical_cm_yr": 0.962,
+          "calidad": "significativa",
+          "dias_latencia": 7,
+          "coherencia": 0.2,
+          "n_fechas": 372
+        }
       },
       "frescura": {
         "comet_ifg": "2026-07-30",
@@ -8726,7 +8852,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Nevado_de_Longavi"
       },
-      "actualizado": "2026-12-24T23:37:11.582458+00:00",
+      "actualizado": "2026-12-28T17:40:29.682984+00:00",
       "comet": {
         "key": "nevado_de_longavi",
         "frame": "091A_12595_081313",
@@ -9310,7 +9436,16 @@
             "imagen": "probmap/20260927_20261009.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "091A_12595_081313",
+        "resumen": {
+          "velocity_cm_yr": 0.02,
+          "vertical_cm_yr": 0.015,
+          "calidad": "significativa",
+          "dias_latencia": 80,
+          "coherencia": 0.29,
+          "n_fechas": 254
+        }
       },
       "frescura": {
         "comet_ifg": "2026-10-09",
@@ -9342,7 +9477,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Nevados_de_Chillan"
       },
-      "actualizado": "2026-12-24T23:37:28.695098+00:00",
+      "actualizado": "2026-12-28T17:40:46.201398+00:00",
       "comet": {
         "key": "nevados_de_chillan",
         "frame": "091A_12777_131313",
@@ -9968,7 +10103,16 @@
             "imagen": "probmap/20261114_20261126.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "091A_12777_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.018,
+          "vertical_cm_yr": 0.068,
+          "calidad": "no_significativa",
+          "dias_latencia": 32,
+          "coherencia": 0.249,
+          "n_fechas": 254
+        }
       },
       "frescura": {
         "comet_ifg": "2026-11-26",
@@ -10000,7 +10144,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Antuco"
       },
-      "actualizado": "2026-12-24T23:37:42.616345+00:00",
+      "actualizado": "2026-12-28T17:41:00.227925+00:00",
       "comet": {
         "key": "antuco",
         "frame": "091A_12777_131313",
@@ -10626,7 +10770,16 @@
             "imagen": "probmap/20261114_20261126.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "091A_12777_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.028,
+          "vertical_cm_yr": -0.018,
+          "calidad": "significativa",
+          "dias_latencia": 32,
+          "coherencia": 0.303,
+          "n_fechas": 251
+        }
       },
       "frescura": {
         "comet_ifg": "2026-11-26",
@@ -10652,13 +10805,13 @@
       "descendente": {
         "track": 83,
         "frame_id": "083D_12832_131313",
-        "par_fechas": "20260810_20260816",
-        "total_interferogramas": 4208,
+        "par_fechas": "20261220_20261226",
+        "total_interferogramas": 4322,
         "unw_disponible": true,
         "coh_disponible": true,
         "ruta_local": "licsar/Copahue"
       },
-      "actualizado": "2026-12-24T23:37:56.331438+00:00",
+      "actualizado": "2026-12-28T17:41:14.235825+00:00",
       "comet": {
         "key": "copahue",
         "frame": "091A_12777_131313",
@@ -11284,14 +11437,23 @@
             "imagen": "probmap/20261114_20261126.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "091A_12777_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.042,
+          "vertical_cm_yr": -0.044,
+          "calidad": "significativa",
+          "dias_latencia": 32,
+          "coherencia": 0.289,
+          "n_fechas": 255
+        }
       },
       "frescura": {
         "comet_ifg": "2026-11-26",
         "frame_asc": "2026-11-26",
-        "frame_desc": "2026-08-16",
+        "frame_desc": "2026-12-26",
         "serie": "2026-11-26",
-        "ultimo_dato": "2026-11-26"
+        "ultimo_dato": "2026-12-26"
       }
     },
     "Callaqui": {
@@ -11310,13 +11472,13 @@
       "descendente": {
         "track": 83,
         "frame_id": "083D_12832_131313",
-        "par_fechas": "20260810_20260816",
-        "total_interferogramas": 4208,
+        "par_fechas": "20261220_20261226",
+        "total_interferogramas": 4322,
         "unw_disponible": true,
         "coh_disponible": true,
         "ruta_local": "licsar/Callaqui"
       },
-      "actualizado": "2026-12-24T23:38:12.541844+00:00",
+      "actualizado": "2026-12-28T17:41:32.245713+00:00",
       "comet": {
         "key": "callaqui",
         "frame": "091A_12777_131313",
@@ -11942,14 +12104,23 @@
             "imagen": "probmap/20261114_20261126.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "091A_12777_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.026,
+          "vertical_cm_yr": -0.021,
+          "calidad": "significativa",
+          "dias_latencia": 32,
+          "coherencia": 0.146,
+          "n_fechas": 257
+        }
       },
       "frescura": {
         "comet_ifg": "2026-11-26",
         "frame_asc": "2026-11-26",
-        "frame_desc": "2026-08-16",
+        "frame_desc": "2026-12-26",
         "serie": "2026-11-26",
-        "ultimo_dato": "2026-11-26"
+        "ultimo_dato": "2026-12-26"
       }
     },
     "Lonquimay": {
@@ -11968,13 +12139,13 @@
       "descendente": {
         "track": 83,
         "frame_id": "083D_12832_131313",
-        "par_fechas": "20260810_20260816",
-        "total_interferogramas": 4208,
+        "par_fechas": "20261220_20261226",
+        "total_interferogramas": 4322,
         "unw_disponible": true,
         "coh_disponible": true,
         "ruta_local": "licsar/Lonquimay"
       },
-      "actualizado": "2026-12-24T23:38:27.192902+00:00",
+      "actualizado": "2026-12-28T17:41:48.628960+00:00",
       "comet": {
         "key": "lonquimay",
         "frame": "091A_12777_131313",
@@ -12600,39 +12771,40 @@
             "imagen": "probmap/20261114_20261126.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "091A_12777_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.045,
+          "vertical_cm_yr": 0.023,
+          "calidad": "significativa",
+          "dias_latencia": 32,
+          "coherencia": 0.271,
+          "n_fechas": 254
+        }
       },
       "frescura": {
         "comet_ifg": "2026-11-26",
         "frame_asc": "2026-11-26",
-        "frame_desc": "2026-08-16",
+        "frame_desc": "2026-12-26",
         "serie": "2026-11-26",
-        "ultimo_dato": "2026-11-26"
+        "ultimo_dato": "2026-12-26"
       }
     },
     "Llaima": {
       "nombre": "Llaima",
       "lat": -38.712,
       "lon": -71.734,
-      "ascendente": {
-        "track": 91,
-        "frame_id": "091A_12777_131313",
-        "par_fechas": "20261114_20261126",
-        "total_interferogramas": 1335,
-        "unw_disponible": true,
-        "coh_disponible": true,
-        "ruta_local": "licsar/Llaima"
-      },
+      "ascendente": null,
       "descendente": {
         "track": 83,
         "frame_id": "083D_12832_131313",
-        "par_fechas": "20260810_20260816",
-        "total_interferogramas": 4208,
+        "par_fechas": "20261220_20261226",
+        "total_interferogramas": 4322,
         "unw_disponible": true,
         "coh_disponible": true,
         "ruta_local": "licsar/Llaima"
       },
-      "actualizado": "2026-12-24T23:38:42.870627+00:00",
+      "actualizado": "2026-12-28T17:42:04.724298+00:00",
       "comet": {
         "key": "llaima",
         "frame": "091A_12777_131313",
@@ -13258,14 +13430,23 @@
             "imagen": "probmap/20261114_20261126.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "091A_12777_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.055,
+          "vertical_cm_yr": 0.042,
+          "calidad": "significativa",
+          "dias_latencia": 32,
+          "coherencia": 0.234,
+          "n_fechas": 257
+        }
       },
       "frescura": {
         "comet_ifg": "2026-11-26",
-        "frame_asc": "2026-11-26",
-        "frame_desc": "2026-08-16",
+        "frame_asc": null,
+        "frame_desc": "2026-12-26",
         "serie": "2026-11-26",
-        "ultimo_dato": "2026-11-26"
+        "ultimo_dato": "2026-12-26"
       }
     },
     "Sollipulli": {
@@ -13284,13 +13465,13 @@
       "descendente": {
         "track": 83,
         "frame_id": "083D_12832_131313",
-        "par_fechas": "20260810_20260816",
-        "total_interferogramas": 4208,
+        "par_fechas": "20261220_20261226",
+        "total_interferogramas": 4322,
         "unw_disponible": true,
         "coh_disponible": true,
         "ruta_local": "licsar/Sollipulli"
       },
-      "actualizado": "2026-12-24T23:38:56.215607+00:00",
+      "actualizado": "2026-12-28T17:42:14.036571+00:00",
       "comet": {
         "key": "sollipulli",
         "frame": "091A_12777_131313",
@@ -13916,14 +14097,23 @@
             "imagen": "probmap/20261114_20261126.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "091A_12777_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.012,
+          "vertical_cm_yr": 0.027,
+          "calidad": "significativa",
+          "dias_latencia": 32,
+          "coherencia": 0.759,
+          "n_fechas": 255
+        }
       },
       "frescura": {
         "comet_ifg": "2026-11-26",
         "frame_asc": "2026-11-26",
-        "frame_desc": "2026-08-16",
+        "frame_desc": "2026-12-26",
         "serie": "2026-11-26",
-        "ultimo_dato": "2026-11-26"
+        "ultimo_dato": "2026-12-26"
       }
     },
     "Villarrica": {
@@ -13942,13 +14132,13 @@
       "descendente": {
         "track": 83,
         "frame_id": "083D_12832_131313",
-        "par_fechas": "20260810_20260816",
-        "total_interferogramas": 4208,
+        "par_fechas": "20261220_20261226",
+        "total_interferogramas": 4322,
         "unw_disponible": true,
         "coh_disponible": true,
         "ruta_local": "licsar/Villarrica"
       },
-      "actualizado": "2026-12-24T23:39:11.574565+00:00",
+      "actualizado": "2026-12-28T17:42:28.251241+00:00",
       "comet": {
         "key": "villarrica",
         "frame": "083D_12832_131313",
@@ -14006,7 +14196,7 @@
           }
         ],
         "prob_deformacion": 0.0,
-        "prob_max": 0.02,
+        "prob_max": 0.03,
         "prob_serie": {
           "dates": [
             "2014-11-16",
@@ -14165,7 +14355,8 @@
             "2026-05-05",
             "2026-06-04",
             "2026-07-11",
-            "2026-08-04"
+            "2026-08-04",
+            "2026-12-14"
           ],
           "means": [
             0.0,
@@ -14239,6 +14430,7 @@
             0.0,
             0.0,
             0.01,
+            0.0,
             0.0,
             0.0,
             0.0,
@@ -14483,69 +14675,79 @@
             0.01,
             0.04,
             0.01,
-            0.01
+            0.01,
+            0.02
           ]
         },
         "probmaps": [
           {
-            "par": "20260717_20260804",
-            "fecha": "2026-07-17 - 2026-08-04",
-            "imagen": "probmap/20260717_20260804.jpg"
+            "par": "20260927_20261214",
+            "fecha": "2026-09-27 - 2026-12-14",
+            "imagen": "probmap/20260927_20261214.jpg"
           },
           {
-            "par": "20260723_20260729",
-            "fecha": "2026-07-23 - 2026-07-29",
-            "imagen": "probmap/20260723_20260729.jpg"
+            "par": "20261003_20261009",
+            "fecha": "2026-10-03 - 2026-10-09",
+            "imagen": "probmap/20261003_20261009.jpg"
           },
           {
-            "par": "20260723_20260804",
-            "fecha": "2026-07-23 - 2026-08-04",
-            "imagen": "probmap/20260723_20260804.jpg"
+            "par": "20261003_20261214",
+            "fecha": "2026-10-03 - 2026-12-14",
+            "imagen": "probmap/20261003_20261214.jpg"
           },
           {
-            "par": "20260723_20260810",
-            "fecha": "2026-07-23 - 2026-08-10",
-            "imagen": "probmap/20260723_20260810.jpg"
+            "par": "20261003_20261220",
+            "fecha": "2026-10-03 - 2026-12-20",
+            "imagen": "probmap/20261003_20261220.jpg"
           },
           {
-            "par": "20260729_20260804",
-            "fecha": "2026-07-29 - 2026-08-04",
-            "imagen": "probmap/20260729_20260804.jpg"
+            "par": "20261009_20261214",
+            "fecha": "2026-10-09 - 2026-12-14",
+            "imagen": "probmap/20261009_20261214.jpg"
           },
           {
-            "par": "20260729_20260810",
-            "fecha": "2026-07-29 - 2026-08-10",
-            "imagen": "probmap/20260729_20260810.jpg"
+            "par": "20261009_20261220",
+            "fecha": "2026-10-09 - 2026-12-20",
+            "imagen": "probmap/20261009_20261220.jpg"
           },
           {
-            "par": "20260729_20260816",
-            "fecha": "2026-07-29 - 2026-08-16",
-            "imagen": "probmap/20260729_20260816.jpg"
+            "par": "20261009_20261226",
+            "fecha": "2026-10-09 - 2026-12-26",
+            "imagen": "probmap/20261009_20261226.jpg"
           },
           {
-            "par": "20260804_20260810",
-            "fecha": "2026-08-04 - 2026-08-10",
-            "imagen": "probmap/20260804_20260810.jpg"
+            "par": "20261214_20261220",
+            "fecha": "2026-12-14 - 2026-12-20",
+            "imagen": "probmap/20261214_20261220.jpg"
           },
           {
-            "par": "20260804_20260816",
-            "fecha": "2026-08-04 - 2026-08-16",
-            "imagen": "probmap/20260804_20260816.jpg"
+            "par": "20261214_20261226",
+            "fecha": "2026-12-14 - 2026-12-26",
+            "imagen": "probmap/20261214_20261226.jpg"
           },
           {
-            "par": "20260810_20260816",
-            "fecha": "2026-08-10 - 2026-08-16",
-            "imagen": "probmap/20260810_20260816.jpg"
+            "par": "20261220_20261226",
+            "fecha": "2026-12-20 - 2026-12-26",
+            "imagen": "probmap/20261220_20261226.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_12832_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.045,
+          "vertical_cm_yr": null,
+          "calidad": "significativa",
+          "dias_latencia": 2,
+          "coherencia": 0.65,
+          "n_fechas": 420
+        }
       },
       "frescura": {
         "comet_ifg": "2026-06-10",
         "frame_asc": "2026-02-27",
-        "frame_desc": "2026-08-16",
+        "frame_desc": "2026-12-26",
         "serie": "2026-08-16",
-        "ultimo_dato": "2026-08-16"
+        "ultimo_dato": "2026-12-26"
       }
     },
     "Quetrupillan": {
@@ -14570,7 +14772,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Quetrupillan"
       },
-      "actualizado": "2026-12-24T23:39:25.965303+00:00",
+      "actualizado": "2026-12-28T17:42:43.009055+00:00",
       "comet": {
         "key": "quetrupillan",
         "frame": "083D_12832_131313",
@@ -14627,8 +14829,8 @@
             "imagen": "comet/20260604_20260610.jpg"
           }
         ],
-        "prob_deformacion": 0.0,
-        "prob_max": 0.05,
+        "prob_deformacion": 0.01,
+        "prob_max": 0.12,
         "prob_serie": {
           "dates": [
             "2014-11-16",
@@ -14787,7 +14989,8 @@
             "2026-05-05",
             "2026-06-04",
             "2026-07-11",
-            "2026-08-04"
+            "2026-08-04",
+            "2026-12-14"
           ],
           "means": [
             0.0,
@@ -14944,6 +15147,7 @@
             0.0,
             0.0,
             0.01,
+            0.0,
             0.0,
             0.0,
             0.0
@@ -15105,62 +15309,72 @@
             0.17,
             0.01,
             0.02,
-            0.01
+            0.01,
+            0.06
           ]
         },
         "probmaps": [
           {
-            "par": "20260717_20260804",
-            "fecha": "2026-07-17 - 2026-08-04",
-            "imagen": "probmap/20260717_20260804.jpg"
+            "par": "20260927_20261214",
+            "fecha": "2026-09-27 - 2026-12-14",
+            "imagen": "probmap/20260927_20261214.jpg"
           },
           {
-            "par": "20260723_20260729",
-            "fecha": "2026-07-23 - 2026-07-29",
-            "imagen": "probmap/20260723_20260729.jpg"
+            "par": "20261003_20261009",
+            "fecha": "2026-10-03 - 2026-10-09",
+            "imagen": "probmap/20261003_20261009.jpg"
           },
           {
-            "par": "20260723_20260804",
-            "fecha": "2026-07-23 - 2026-08-04",
-            "imagen": "probmap/20260723_20260804.jpg"
+            "par": "20261003_20261214",
+            "fecha": "2026-10-03 - 2026-12-14",
+            "imagen": "probmap/20261003_20261214.jpg"
           },
           {
-            "par": "20260723_20260810",
-            "fecha": "2026-07-23 - 2026-08-10",
-            "imagen": "probmap/20260723_20260810.jpg"
+            "par": "20261003_20261220",
+            "fecha": "2026-10-03 - 2026-12-20",
+            "imagen": "probmap/20261003_20261220.jpg"
           },
           {
-            "par": "20260729_20260804",
-            "fecha": "2026-07-29 - 2026-08-04",
-            "imagen": "probmap/20260729_20260804.jpg"
+            "par": "20261009_20261214",
+            "fecha": "2026-10-09 - 2026-12-14",
+            "imagen": "probmap/20261009_20261214.jpg"
           },
           {
-            "par": "20260729_20260810",
-            "fecha": "2026-07-29 - 2026-08-10",
-            "imagen": "probmap/20260729_20260810.jpg"
+            "par": "20261009_20261220",
+            "fecha": "2026-10-09 - 2026-12-20",
+            "imagen": "probmap/20261009_20261220.jpg"
           },
           {
-            "par": "20260729_20260816",
-            "fecha": "2026-07-29 - 2026-08-16",
-            "imagen": "probmap/20260729_20260816.jpg"
+            "par": "20261009_20261226",
+            "fecha": "2026-10-09 - 2026-12-26",
+            "imagen": "probmap/20261009_20261226.jpg"
           },
           {
-            "par": "20260804_20260810",
-            "fecha": "2026-08-04 - 2026-08-10",
-            "imagen": "probmap/20260804_20260810.jpg"
+            "par": "20261214_20261220",
+            "fecha": "2026-12-14 - 2026-12-20",
+            "imagen": "probmap/20261214_20261220.jpg"
           },
           {
-            "par": "20260804_20260816",
-            "fecha": "2026-08-04 - 2026-08-16",
-            "imagen": "probmap/20260804_20260816.jpg"
+            "par": "20261214_20261226",
+            "fecha": "2026-12-14 - 2026-12-26",
+            "imagen": "probmap/20261214_20261226.jpg"
           },
           {
-            "par": "20260810_20260816",
-            "fecha": "2026-08-10 - 2026-08-16",
-            "imagen": "probmap/20260810_20260816.jpg"
+            "par": "20261220_20261226",
+            "fecha": "2026-12-20 - 2026-12-26",
+            "imagen": "probmap/20261220_20261226.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_12832_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.046,
+          "vertical_cm_yr": null,
+          "calidad": "significativa",
+          "dias_latencia": 2,
+          "coherencia": 0.786,
+          "n_fechas": 419
+        }
       },
       "frescura": {
         "comet_ifg": "2026-06-10",
@@ -15192,7 +15406,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Lanin"
       },
-      "actualizado": "2026-12-24T23:39:39.800919+00:00",
+      "actualizado": "2026-12-28T17:42:59.246012+00:00",
       "comet": {
         "key": "lanin",
         "frame": "083D_13027_131313",
@@ -15788,7 +16002,16 @@
             "imagen": "probmap/20261126_20261202.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_13027_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.005,
+          "vertical_cm_yr": 0.008,
+          "calidad": "significativa",
+          "dias_latencia": 26,
+          "coherencia": 0.238,
+          "n_fechas": 418
+        }
       },
       "frescura": {
         "comet_ifg": "2026-08-16",
@@ -15820,7 +16043,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Mocho_Choshuenco"
       },
-      "actualizado": "2026-12-24T23:39:52.271567+00:00",
+      "actualizado": "2026-12-28T17:43:13.797113+00:00",
       "comet": {
         "key": "mocho-choshuenco",
         "frame": "083D_13027_131313",
@@ -16416,7 +16639,16 @@
             "imagen": "probmap/20261126_20261202.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_13027_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.005,
+          "vertical_cm_yr": 0.045,
+          "calidad": "discontinua",
+          "dias_latencia": 26,
+          "coherencia": 0.118,
+          "n_fechas": 333
+        }
       },
       "frescura": {
         "comet_ifg": "2026-05-05",
@@ -16448,7 +16680,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Carran___Los_Venados"
       },
-      "actualizado": "2026-12-24T23:40:04.798750+00:00",
+      "actualizado": "2026-12-28T17:43:27.758899+00:00",
       "comet": {
         "key": "carran_los_venados",
         "frame": "164A_13146_131313",
@@ -17032,7 +17264,16 @@
             "imagen": "probmap/20260510_20260522.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "164A_13146_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.044,
+          "vertical_cm_yr": -0.012,
+          "calidad": "significativa",
+          "dias_latencia": 220,
+          "coherencia": 0.25,
+          "n_fechas": 320
+        }
       },
       "frescura": {
         "comet_ifg": "2026-05-22",
@@ -17064,7 +17305,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Puyehue___Cordon_Caulle"
       },
-      "actualizado": "2026-12-24T23:40:17.627154+00:00",
+      "actualizado": "2026-12-28T17:43:43.484616+00:00",
       "comet": {
         "key": "puyehue_cordon_caulle",
         "frame": "164A_13146_131313",
@@ -17648,7 +17889,16 @@
             "imagen": "probmap/20260510_20260522.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "164A_13146_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.048,
+          "vertical_cm_yr": null,
+          "calidad": "significativa",
+          "dias_latencia": 220,
+          "coherencia": 0.272,
+          "n_fechas": 321
+        }
       },
       "frescura": {
         "comet_ifg": "2026-05-22",
@@ -17680,7 +17930,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Antillanca___Casablanca"
       },
-      "actualizado": "2026-12-24T23:40:29.934567+00:00",
+      "actualizado": "2026-12-28T17:43:57.005487+00:00",
       "comet": {
         "key": "antillanca_group",
         "frame": "164A_13146_131313",
@@ -18264,7 +18514,16 @@
             "imagen": "probmap/20260510_20260522.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "164A_13146_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.02,
+          "vertical_cm_yr": -0.031,
+          "calidad": "significativa",
+          "dias_latencia": 220,
+          "coherencia": 0.21,
+          "n_fechas": 323
+        }
       },
       "frescura": {
         "comet_ifg": "2026-05-22",
@@ -18296,7 +18555,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Osorno"
       },
-      "actualizado": "2026-12-24T23:40:46.041001+00:00",
+      "actualizado": "2026-12-28T17:44:10.998570+00:00",
       "comet": {
         "key": "osorno",
         "frame": "083D_13222_131313",
@@ -18874,7 +19133,16 @@
             "imagen": "probmap/20261214_20261220.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_13222_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.001,
+          "vertical_cm_yr": 0.023,
+          "calidad": "no_significativa",
+          "dias_latencia": 8,
+          "coherencia": 0.923,
+          "n_fechas": 335
+        }
       },
       "frescura": {
         "comet_ifg": "2026-12-20",
@@ -18906,7 +19174,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Calbuco"
       },
-      "actualizado": "2026-12-24T23:40:59.001812+00:00",
+      "actualizado": "2026-12-28T17:44:24.502865+00:00",
       "comet": {
         "key": "calbuco",
         "frame": "083D_13222_131313",
@@ -19484,7 +19752,16 @@
             "imagen": "probmap/20261214_20261220.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_13222_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.017,
+          "vertical_cm_yr": 0.039,
+          "calidad": "significativa",
+          "dias_latencia": 8,
+          "coherencia": 0.145,
+          "n_fechas": 335
+        }
       },
       "frescura": {
         "comet_ifg": "2026-12-20",
@@ -19516,7 +19793,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Hornopiren"
       },
-      "actualizado": "2026-12-24T23:41:11.324994+00:00",
+      "actualizado": "2026-12-28T17:44:40.497538+00:00",
       "comet": {
         "key": "hornopiren",
         "frame": "083D_13222_131313",
@@ -20094,7 +20371,16 @@
             "imagen": "probmap/20261214_20261220.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_13222_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.004,
+          "vertical_cm_yr": -0.016,
+          "calidad": "no_significativa",
+          "dias_latencia": 8,
+          "coherencia": 0.093,
+          "n_fechas": 334
+        }
       },
       "frescura": {
         "comet_ifg": "2026-12-20",
@@ -20126,7 +20412,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Huequi"
       },
-      "actualizado": "2026-12-24T23:41:24.987374+00:00",
+      "actualizado": "2026-12-28T17:44:55.332735+00:00",
       "comet": {
         "key": "huequi",
         "frame": "083D_13222_131313",
@@ -20704,7 +20990,16 @@
             "imagen": "probmap/20261214_20261220.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_13222_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.01,
+          "vertical_cm_yr": 0.015,
+          "calidad": "significativa",
+          "dias_latencia": 8,
+          "coherencia": 0.135,
+          "n_fechas": 329
+        }
       },
       "frescura": {
         "comet_ifg": "2026-12-20",
@@ -20736,7 +21031,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Michinmahuida"
       },
-      "actualizado": "2026-12-24T23:41:36.704024+00:00",
+      "actualizado": "2026-12-28T17:45:09.189030+00:00",
       "comet": {
         "key": "michinmahuida",
         "frame": "083D_13222_131313",
@@ -21314,7 +21609,16 @@
             "imagen": "probmap/20261214_20261220.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_13222_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.017,
+          "vertical_cm_yr": 0.02,
+          "calidad": "significativa",
+          "dias_latencia": 8,
+          "coherencia": 0.12,
+          "n_fechas": 300
+        }
       },
       "frescura": {
         "comet_ifg": "2026-12-20",
@@ -21346,7 +21650,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Chaiten"
       },
-      "actualizado": "2026-12-24T23:41:51.766989+00:00",
+      "actualizado": "2026-12-28T17:45:24.871552+00:00",
       "comet": {
         "key": "chaiten",
         "frame": "083D_13222_131313",
@@ -21924,7 +22228,16 @@
             "imagen": "probmap/20261214_20261220.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_13222_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.004,
+          "vertical_cm_yr": -0.01,
+          "calidad": "significativa",
+          "dias_latencia": 8,
+          "coherencia": 0.186,
+          "n_fechas": 304
+        }
       },
       "frescura": {
         "comet_ifg": "2026-12-20",
@@ -21956,7 +22269,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Corcovado"
       },
-      "actualizado": "2026-12-24T23:42:06.606647+00:00",
+      "actualizado": "2026-12-28T17:45:39.716480+00:00",
       "comet": {
         "key": "corcovado",
         "frame": "083D_13222_131313",
@@ -22534,7 +22847,16 @@
             "imagen": "probmap/20261214_20261220.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_13222_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.001,
+          "vertical_cm_yr": 0.016,
+          "calidad": "no_significativa",
+          "dias_latencia": 8,
+          "coherencia": 0.218,
+          "n_fechas": 302
+        }
       },
       "frescura": {
         "comet_ifg": "2026-12-20",
@@ -22566,7 +22888,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Yate"
       },
-      "actualizado": "2026-12-24T23:42:18.699043+00:00",
+      "actualizado": "2026-12-28T17:45:53.986260+00:00",
       "comet": {
         "key": "yate",
         "frame": "083D_13222_131313",
@@ -23144,7 +23466,16 @@
             "imagen": "probmap/20261214_20261220.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_13222_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.002,
+          "vertical_cm_yr": 0.019,
+          "calidad": "no_significativa",
+          "dias_latencia": 8,
+          "coherencia": 0.117,
+          "n_fechas": 334
+        }
       },
       "frescura": {
         "comet_ifg": "2026-12-20",
@@ -23176,7 +23507,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Melimoyu"
       },
-      "actualizado": "2026-12-24T23:42:30.689266+00:00",
+      "actualizado": "2026-12-28T17:46:07.426672+00:00",
       "comet": {
         "key": "melimoyu",
         "frame": "083D_13416_131313",
@@ -23817,7 +24148,16 @@
             "imagen": "probmap/20261202_20261208.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_13416_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.04,
+          "vertical_cm_yr": null,
+          "calidad": "discontinua",
+          "dias_latencia": 1851,
+          "coherencia": 0.101,
+          "n_fechas": 129
+        }
       },
       "frescura": {
         "comet_ifg": "2026-12-08",
@@ -23831,7 +24171,15 @@
       "nombre": "Mentolat",
       "lat": -44.7,
       "lon": -73.082,
-      "ascendente": null,
+      "ascendente": {
+        "track": 62,
+        "frame_id": "062A_13470_131313",
+        "par_fechas": "20261130_20261212",
+        "total_interferogramas": 1384,
+        "unw_disponible": false,
+        "coh_disponible": true,
+        "ruta_local": "licsar/Mentolat"
+      },
       "descendente": {
         "track": 83,
         "frame_id": "083D_13416_131313",
@@ -23841,7 +24189,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Mentolat"
       },
-      "actualizado": "2026-12-24T23:42:45.411719+00:00",
+      "actualizado": "2026-12-28T17:46:22.394556+00:00",
       "comet": {
         "key": "mentolat",
         "frame": "083D_13416_131313",
@@ -24482,14 +24830,23 @@
             "imagen": "probmap/20261202_20261208.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_13416_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.01,
+          "vertical_cm_yr": null,
+          "calidad": "discontinua",
+          "dias_latencia": 1851,
+          "coherencia": 0.132,
+          "n_fechas": 128
+        }
       },
       "frescura": {
         "comet_ifg": "2026-12-08",
-        "frame_asc": null,
+        "frame_asc": "2026-12-12",
         "frame_desc": "2026-12-08",
         "serie": "2026-11-09",
-        "ultimo_dato": "2026-12-08"
+        "ultimo_dato": "2026-12-12"
       }
     },
     "Maca": {
@@ -24514,7 +24871,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Maca"
       },
-      "actualizado": "2026-12-24T23:42:52.163765+00:00",
+      "actualizado": "2026-12-28T17:46:36.526754+00:00",
       "comet": {
         "key": "maca",
         "frame": "083D_13416_131313",
@@ -25155,7 +25512,16 @@
             "imagen": "probmap/20261202_20261208.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_13416_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.011,
+          "vertical_cm_yr": null,
+          "calidad": "discontinua",
+          "dias_latencia": 1863,
+          "coherencia": 0.157,
+          "n_fechas": 105
+        }
       },
       "frescura": {
         "comet_ifg": "2026-12-08",
@@ -25187,7 +25553,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Cay"
       },
-      "actualizado": "2026-12-24T23:43:05.953627+00:00",
+      "actualizado": "2026-12-28T17:46:51.559705+00:00",
       "comet": {
         "key": "cay",
         "frame": "083D_13416_131313",
@@ -25831,7 +26197,16 @@
             "imagen": "probmap/20261202_20261208.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "083D_13416_131313",
+        "resumen": {
+          "velocity_cm_yr": -0.037,
+          "vertical_cm_yr": null,
+          "calidad": "discontinua",
+          "dias_latencia": 1851,
+          "coherencia": 0.132,
+          "n_fechas": 107
+        }
       },
       "frescura": {
         "comet_ifg": "2026-12-08",
@@ -25846,10 +26221,10 @@
       "lat": -45.9,
       "lon": -72.97,
       "ascendente": {
-        "track": 135,
-        "frame_id": "135A_13535_111313",
-        "par_fechas": "20260801_20260807",
-        "total_interferogramas": 1627,
+        "track": 62,
+        "frame_id": "062A_13661_121313",
+        "par_fechas": "20261130_20261212",
+        "total_interferogramas": 2636,
         "unw_disponible": true,
         "coh_disponible": true,
         "ruta_local": "licsar/Hudson"
@@ -25863,7 +26238,7 @@
         "coh_disponible": true,
         "ruta_local": "licsar/Hudson"
       },
-      "actualizado": "2026-12-24T23:43:19.020337+00:00",
+      "actualizado": "2026-12-28T17:47:04.969414+00:00",
       "comet": {
         "key": "cerro_hudson",
         "frame": "010D_13610_131313",
@@ -26453,14 +26828,23 @@
             "imagen": "probmap/20260817_20260829.jpg"
           }
         ],
-        "timeseries": true
+        "timeseries": true,
+        "frame_serie": "010D_13610_131313",
+        "resumen": {
+          "velocity_cm_yr": 0.085,
+          "vertical_cm_yr": null,
+          "calidad": "significativa",
+          "dias_latencia": 121,
+          "coherencia": 0.073,
+          "n_fechas": 159
+        }
       },
       "frescura": {
         "comet_ifg": "2026-08-29",
-        "frame_asc": "2026-08-07",
+        "frame_asc": "2026-12-12",
         "frame_desc": "2026-07-29",
         "serie": "2026-08-29",
-        "ultimo_dato": "2026-08-29"
+        "ultimo_dato": "2026-12-12"
       }
     }
   },
